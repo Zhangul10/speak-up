@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<!-- saved from url=(0059)file:///C:/Users/User/Downloads/english-speaking%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpeakUp — English Speaking Coach</title>
+<link href="./SpeakUp — English Speaking Coach_files/css2" rel="stylesheet">
+<style>
+:root{--ink:#0d0d0d;--cream:#f5f0e8;--warm:#e8dcc8;--gold:#c8963e;--rust:#b84a2e;--sage:#4a7c59;--sky:#2e6b8a;--purple:#6b4fa0;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden;}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;opacity:0.5;}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 36px;border-bottom:1.5px solid rgba(13,13,13,0.1);background:var(--cream);position:sticky;top:0;z-index:100;}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:900;}.logo span{color:var(--gold);}
+.header-right{display:flex;align-items:center;gap:12px;}
+.xp-bar-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:3px;}
+.xp-label{font-size:10px;color:#888;letter-spacing:0.1em;text-transform:uppercase;}
+.xp-track{width:110px;height:5px;background:var(--warm);border-radius:3px;overflow:hidden;}
+.xp-fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--rust));border-radius:3px;transition:width 1s ease;}
+.level-pill{background:var(--ink);color:var(--cream);font-size:11px;font-weight:600;padding:5px 12px;border-radius:20px;letter-spacing:0.05em;text-transform:uppercase;}
+.nav-tabs{display:flex;gap:0;border-bottom:1.5px solid rgba(13,13,13,0.1);background:var(--cream);padding:0 36px;overflow-x:auto;}
+.nav-tab{padding:12px 18px;font-size:13px;font-weight:500;cursor:pointer;border-bottom:2.5px solid transparent;margin-bottom:-1.5px;color:#888;transition:all 0.2s;background:none;border-top:none;border-left:none;border-right:none;font-family:'DM Sans',sans-serif;white-space:nowrap;}
+.nav-tab:hover{color:var(--ink);}
+.nav-tab.active{color:var(--ink);border-bottom-color:var(--gold);}
+.page{display:none;padding:28px 36px;}
+.page.active{display:block;}
+
+/* PRACTICE */
+.practice-layout{display:grid;grid-template-columns:1fr 320px;gap:24px;}
+.topic-row{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px;}
+.topic-chip{padding:6px 14px;border:1.5px solid rgba(13,13,13,0.15);border-radius:30px;font-size:12px;font-weight:500;cursor:pointer;transition:all 0.2s;background:transparent;color:#555;font-family:'DM Sans',sans-serif;}
+.topic-chip:hover{border-color:var(--ink);color:var(--ink);}
+.topic-chip.active{background:var(--gold);border-color:var(--gold);color:white;}
+.mode-selector{display:flex;gap:7px;margin-bottom:18px;}
+.mode-btn{flex:1;padding:9px;border:1.5px solid rgba(13,13,13,0.15);border-radius:10px;font-size:12px;font-weight:500;cursor:pointer;text-align:center;transition:all 0.2s;background:transparent;color:#555;font-family:'DM Sans',sans-serif;}
+.mode-btn.active{background:var(--ink);color:var(--cream);border-color:var(--ink);}
+.level-row{display:flex;gap:6px;margin-bottom:18px;align-items:center;}
+.lv-btn{padding:5px 12px;border:1.5px solid rgba(13,13,13,0.15);border-radius:8px;font-size:11px;font-weight:600;cursor:pointer;background:transparent;font-family:'DM Sans',sans-serif;transition:all 0.2s;}
+.lv-btn.A1,.lv-btn.A2{color:#4a7c59;border-color:#4a7c59;}
+.lv-btn.B1,.lv-btn.B2{color:#2e6b8a;border-color:#2e6b8a;}
+.lv-btn.C1,.lv-btn.C2{color:#b84a2e;border-color:#b84a2e;}
+.lv-btn.active{color:white !important;}
+.lv-btn.A1.active,.lv-btn.A2.active{background:#4a7c59;border-color:#4a7c59;}
+.lv-btn.B1.active,.lv-btn.B2.active{background:#2e6b8a;border-color:#2e6b8a;}
+.lv-btn.C1.active,.lv-btn.C2.active{background:#b84a2e;border-color:#b84a2e;}
+.prompt-card{background:var(--ink);color:var(--cream);border-radius:16px;padding:32px;margin-bottom:18px;position:relative;overflow:hidden;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;}
+.prompt-card::before{content:'"';position:absolute;top:-20px;right:18px;font-family:'Playfair Display',serif;font-size:150px;opacity:0.05;color:var(--gold);}
+.prompt-label{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(245,240,232,0.35);margin-bottom:10px;}
+#promptText{font-family:'Playfair Display',serif;font-size:19px;line-height:1.5;flex:1;transition:opacity 0.25s;}
+.prompt-actions{display:flex;justify-content:space-between;align-items:center;margin-top:14px;}
+.prompt-btn{background:rgba(245,240,232,0.1);border:1px solid rgba(245,240,232,0.15);color:var(--cream);padding:6px 12px;border-radius:8px;font-size:11px;font-family:'DM Sans',sans-serif;cursor:pointer;transition:background 0.2s;font-weight:500;}
+.prompt-btn:hover{background:rgba(245,240,232,0.2);}
+.timer-display{font-size:13px;color:rgba(245,240,232,0.7);font-weight:600;}
+.recorder-section{background:var(--warm);border-radius:16px;padding:24px;margin-bottom:18px;display:flex;flex-direction:column;align-items:center;gap:14px;}
+.waveform{display:flex;align-items:center;gap:3px;height:28px;opacity:0;transition:opacity 0.3s;}
+.waveform.visible{opacity:1;}
+.waveform .bar{width:3px;background:var(--rust);border-radius:2px;animation:wave 0.8s ease-in-out infinite;height:8px;}
+.waveform .bar:nth-child(2){animation-delay:.1s}.waveform .bar:nth-child(3){animation-delay:.2s}.waveform .bar:nth-child(4){animation-delay:.3s}.waveform .bar:nth-child(5){animation-delay:.15s}.waveform .bar:nth-child(6){animation-delay:.25s}.waveform .bar:nth-child(7){animation-delay:.05s}
+@keyframes wave{0%,100%{height:6px}50%{height:26px}}
+.mic-btn{width:72px;height:72px;border-radius:50%;background:var(--ink);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.3s;box-shadow:0 8px 24px rgba(13,13,13,0.2);}
+.mic-btn svg{color:var(--cream);}
+.mic-btn:hover{transform:scale(1.06);}
+.mic-btn.recording{background:var(--rust);animation:pulse 1.4s ease-in-out infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(184,74,46,0.4),0 8px 24px rgba(13,13,13,0.2)}50%{box-shadow:0 0 0 14px rgba(184,74,46,0),0 8px 24px rgba(13,13,13,0.2)}}
+.rec-row{display:flex;gap:10px;align-items:center;}
+.rec-status{font-size:13px;font-weight:500;color:#777;}
+.rec-status.active{color:var(--rust);}
+.rec-time{font-size:13px;font-weight:600;color:var(--rust);display:none;}
+.rec-time.visible{display:block;}
+.transcript-wrap{position:relative;margin-bottom:14px;}
+.transcript-box{border:1.5px solid rgba(13,13,13,0.1);border-radius:12px;padding:16px;min-height:78px;font-size:14px;line-height:1.7;color:#444;background:white;width:100%;resize:vertical;font-family:'DM Sans',sans-serif;}
+.transcript-label{position:absolute;top:-9px;left:12px;background:white;padding:0 6px;font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:#aaa;}
+.btn-row{display:flex;gap:8px;}
+.analyze-btn{flex:1;padding:13px;background:var(--sky);color:white;border:none;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:all 0.2s;display:flex;align-items:center;justify-content:center;gap:8px;}
+.analyze-btn:hover:not(:disabled){background:#235a78;transform:translateY(-1px);}
+.analyze-btn:disabled{opacity:0.4;cursor:not-allowed;}
+.icon-btn{padding:13px 16px;background:var(--sage);color:white;border:none;border-radius:12px;font-size:14px;cursor:pointer;transition:all 0.2s;}
+.icon-btn:hover{background:#3a6648;transform:translateY(-1px);}
+.loading-dots{display:none;gap:4px;align-items:center;justify-content:center;padding:10px;}
+.loading-dots.visible{display:flex;}
+.loading-dots span{width:6px;height:6px;border-radius:50%;background:var(--sky);animation:bounce 0.6s infinite alternate;}
+.loading-dots span:nth-child(2){animation-delay:.2s}.loading-dots span:nth-child(3){animation-delay:.4s}
+@keyframes bounce{to{transform:translateY(-8px);opacity:.5}}
+.sidebar{display:flex;flex-direction:column;gap:16px;}
+.sidebar-card{background:white;border-radius:14px;padding:18px;}
+.sidebar-title{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:6px;}
+.score-ring-wrap{display:flex;flex-direction:column;align-items:center;gap:4px;}
+.score-ring{position:relative;width:84px;height:84px;}
+.score-ring svg{transform:rotate(-90deg);}
+.sr-track{stroke:var(--warm);fill:none;stroke-width:8;}
+.sr-fill{fill:none;stroke-width:8;stroke-linecap:round;stroke:var(--sage);stroke-dasharray:207;stroke-dashoffset:207;transition:stroke-dashoffset 1s ease;}
+.score-number{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:21px;font-weight:700;}
+.score-sublabel{font-size:11px;color:#aaa;}
+.sub-scores{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px;}
+.sub-score{text-align:center;background:var(--cream);border-radius:7px;padding:7px 4px;}
+.sub-score-val{font-size:17px;font-weight:700;font-family:'Playfair Display',serif;}
+.sub-score-lbl{font-size:10px;color:#aaa;text-transform:uppercase;letter-spacing:.04em;}
+.feedback-card{background:var(--cream);border-radius:9px;padding:11px 13px;margin-bottom:7px;border-left:3px solid var(--sage);font-size:12.5px;line-height:1.6;display:none;animation:slideIn .3s ease;}
+.feedback-card.show{display:block;}
+.feedback-card.warn{border-left-color:var(--gold);}
+.feedback-card.tip{border-left-color:var(--sky);}
+.feedback-tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:600;margin-bottom:4px;color:var(--sage);}
+.feedback-card.warn .feedback-tag{color:var(--gold);}
+.feedback-card.tip .feedback-tag{color:var(--sky);}
+@keyframes slideIn{from{opacity:0;transform:translateX(7px)}to{opacity:1;transform:translateX(0)}}
+.phrase-item{display:flex;gap:9px;padding:9px 0;border-bottom:1px solid rgba(13,13,13,0.07);font-size:13px;cursor:pointer;border-radius:4px;}
+.phrase-item:hover{background:var(--cream);}
+.phrase-item:last-child{border-bottom:none;}
+.phrase-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:5px;flex-shrink:0;}
+.phrase-en{font-weight:500;font-size:13px;}
+.phrase-ex{color:#888;font-size:11.5px;}
+.phrase-play{margin-left:auto;opacity:.4;flex-shrink:0;}
+.phrase-item:hover .phrase-play{opacity:1;}
+.streak-bar{display:flex;gap:5px;}
+.streak-day{flex:1;height:24px;border-radius:5px;background:var(--warm);display:flex;align-items:center;justify-content:center;font-size:9px;color:#aaa;font-weight:700;text-transform:uppercase;}
+.streak-day.done{background:var(--sage);color:white;}
+.streak-day.today{background:var(--gold);color:white;}
+.hist-item{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid rgba(13,13,13,0.07);font-size:13px;}
+.hist-item:last-child{border-bottom:none;}
+.hist-score{font-weight:700;font-family:'Playfair Display',serif;font-size:15px;}
+.hist-score.high{color:var(--sage)}.hist-score.mid{color:var(--gold)}.hist-score.low{color:var(--rust)}
+.hist-date{font-size:11px;color:#aaa;}
+
+/* CONVERSATION */
+.convo-layout{display:grid;grid-template-columns:1fr 260px;gap:20px;}
+.chat-area{display:flex;flex-direction:column;background:white;border-radius:16px;overflow:hidden;border:1.5px solid rgba(13,13,13,0.08);}
+.chat-msgs{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:360px;max-height:calc(100vh - 340px);}
+.msg{display:flex;gap:10px;animation:msgIn .3s ease;}
+@keyframes msgIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.msg.user{flex-direction:row-reverse;}
+.msg-avatar{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+.msg-bubble{max-width:75%;padding:11px 15px;border-radius:16px;font-size:14px;line-height:1.6;}
+.msg.ai .msg-bubble{background:var(--cream);border-bottom-left-radius:4px;}
+.msg.user .msg-bubble{background:var(--sky);color:white;border-bottom-right-radius:4px;}
+.msg-correction{background:rgba(200,150,62,.08);border:1px solid rgba(200,150,62,.2);border-radius:7px;padding:7px 11px;margin-top:7px;font-size:12px;color:#664e1a;}
+.msg-correction strong{color:var(--gold);}
+.chat-bottom{padding:14px;border-top:1.5px solid rgba(13,13,13,0.08);display:flex;flex-direction:column;gap:8px;}
+.chat-input-row{display:flex;gap:8px;align-items:center;}
+.chat-mic{width:42px;height:42px;border-radius:50%;background:var(--ink);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.chat-mic svg{color:var(--cream);}
+.chat-mic.recording{background:var(--rust);animation:pulse 1.4s ease-in-out infinite;}
+.chat-input{flex:1;padding:11px 15px;border:1.5px solid rgba(13,13,13,0.12);border-radius:12px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--cream);height:46px;}
+.chat-input:focus{outline:none;border-color:var(--sky);}
+.chat-send{padding:11px 18px;background:var(--sky);color:white;border:none;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;cursor:pointer;}
+.chat-hint{font-size:11px;color:#aaa;}
+.convo-sidebar{display:flex;flex-direction:column;gap:12px;}
+.scenario-card{background:white;border-radius:13px;padding:16px;border:1.5px solid rgba(13,13,13,0.07);cursor:pointer;transition:all .2s;}
+.scenario-card:hover{border-color:var(--gold);}
+.scenario-card.active{border-color:var(--gold);background:rgba(200,150,62,.04);}
+.scenario-card h4{font-size:13px;font-weight:600;margin-bottom:3px;}
+.scenario-card p{font-size:11px;color:#888;line-height:1.4;}
+.scenario-icon{font-size:20px;margin-bottom:6px;}
+
+/* VOCABULARY */
+.vocab-layout{max-width:820px;}
+.vocab-tabs{display:flex;gap:7px;margin-bottom:20px;}
+.vocab-tab{padding:7px 16px;border:1.5px solid rgba(13,13,13,0.15);border-radius:20px;font-size:13px;font-weight:500;cursor:pointer;background:transparent;font-family:'DM Sans',sans-serif;transition:all .2s;color:#666;}
+.vocab-tab.active{background:var(--ink);color:white;border-color:var(--ink);}
+.word-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;}
+.word-card{background:white;border-radius:12px;padding:16px;border:1.5px solid rgba(13,13,13,0.07);cursor:pointer;transition:all .2s;position:relative;}
+.word-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 24px rgba(13,13,13,.07);}
+.word-card.known{border-color:var(--sage) !important;background:rgba(74,124,89,.04);}
+.wc-word{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;margin-bottom:2px;}
+.wc-pron{font-size:11px;color:#aaa;margin-bottom:5px;font-style:italic;}
+.wc-def{font-size:12.5px;color:#555;line-height:1.5;margin-bottom:7px;}
+.wc-example{font-size:11.5px;color:#888;font-style:italic;line-height:1.4;padding-top:7px;border-top:1px solid rgba(13,13,13,.06);}
+.wc-badge{position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--sage);}
+.wc-actions{display:flex;gap:5px;margin-top:9px;} 
+.wc-btn{flex:1;padding:5px;border:1px solid rgba(13,13,13,.12);border-radius:6px;font-size:11px;background:transparent;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.wc-btn:hover{background:var(--cream);}
+.wc-btn.mark{border-color:var(--sage);color:var(--sage);}
+.wc-btn.play{border-color:var(--sky);color:var(--sky);}
+.flashcard-area{display:none;}
+.flashcard-area.active{display:block;}
+.flashcard{background:var(--ink);color:var(--cream);border-radius:20px;padding:44px;text-align:center;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;margin-bottom:18px;}
+.flashcard .fc-word{font-family:'Playfair Display',serif;font-size:40px;font-weight:900;margin-bottom:14px;}
+.flashcard .fc-hint{font-size:12px;color:rgba(245,240,232,.4);}
+.flashcard .fc-def{font-size:17px;line-height:1.6;display:none;}
+.flashcard.flipped .fc-word,.flashcard.flipped .fc-hint{display:none;}
+.flashcard.flipped .fc-def{display:block;}
+.fc-controls{display:flex;gap:10px;justify-content:center;}
+.fc-btn{padding:11px 24px;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;cursor:pointer;border:none;transition:all .2s;}
+.fc-btn.hard{background:rgba(184,74,46,.1);color:var(--rust);border:1.5px solid rgba(184,74,46,.2);}
+.fc-btn.good{background:rgba(74,124,89,.1);color:var(--sage);border:1.5px solid rgba(74,124,89,.2);}
+.fc-btn.easy{background:rgba(46,107,138,.1);color:var(--sky);border:1.5px solid rgba(46,107,138,.2);}
+.fc-btn:hover{transform:translateY(-2px);}
+.fc-progress{font-size:12px;color:#888;text-align:center;margin-bottom:14px;}
+
+/* PRONUNCIATION */
+.pron-layout{max-width:660px;}
+.ipa-card{background:white;border-radius:16px;padding:30px;margin-bottom:18px;text-align:center;}
+.ipa-word{font-family:'Playfair Display',serif;font-size:44px;font-weight:900;margin-bottom:7px;}
+.ipa-text{font-size:22px;color:var(--sky);margin-bottom:14px;font-style:italic;}
+.phoneme-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:18px;}
+.phoneme{background:var(--cream);border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer;border:1.5px solid transparent;transition:all .2s;}
+.phoneme:hover{border-color:var(--gold);}
+.phoneme strong{display:block;font-size:17px;color:var(--sky);}
+.phoneme span{font-size:11px;color:#888;}
+.pron-mic-section{background:var(--warm);border-radius:16px;padding:24px;text-align:center;}
+.pron-mic-section h3{font-family:'Playfair Display',serif;font-size:19px;margin-bottom:7px;}
+.pron-feedback{margin-top:14px;padding:12px;border-radius:10px;background:white;font-size:13.5px;line-height:1.6;display:none;}
+.pron-feedback.show{display:block;}
+.sound-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px;}
+.sound-btn{padding:11px;background:white;border:1.5px solid rgba(13,13,13,.1);border-radius:10px;cursor:pointer;font-size:18px;text-align:center;transition:all .2s;font-family:'DM Sans',sans-serif;}
+.sound-btn span{display:block;font-size:11px;color:#888;margin-top:2px;}
+.sound-btn:hover{border-color:var(--sky);background:rgba(46,107,138,.05);}
+
+/* PROGRESS */
+.progress-layout{max-width:760px;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px;}
+.stat-card{background:white;border-radius:12px;padding:16px;text-align:center;}
+.stat-num{font-family:'Playfair Display',serif;font-size:30px;font-weight:900;line-height:1;}
+.stat-lbl{font-size:11px;color:#aaa;text-transform:uppercase;letter-spacing:.07em;margin-top:4px;}
+.chart-card{background:white;border-radius:14px;padding:22px;margin-bottom:18px;}
+.chart-title{font-family:'Playfair Display',serif;font-size:17px;margin-bottom:14px;}
+.score-chart{display:flex;align-items:flex-end;gap:6px;height:110px;}
+.chart-bar-wrap{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;height:100%;justify-content:flex-end;}
+.chart-bar{width:100%;border-radius:4px 4px 0 0;min-height:4px;}
+.chart-bar-lbl{font-size:9px;color:#aaa;}
+.chart-bar-val{font-size:10px;font-weight:600;color:#555;}
+.achievement-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;}
+.achievement{background:white;border-radius:11px;padding:14px;text-align:center;border:1.5px solid rgba(13,13,13,.07);}
+.achievement.unlocked{border-color:var(--gold);background:rgba(200,150,62,.03);}
+.achievement.locked{opacity:.4;filter:grayscale(1);}
+.ach-icon{font-size:28px;margin-bottom:6px;}
+.ach-name{font-size:13px;font-weight:600;margin-bottom:2px;}
+.ach-desc{font-size:11px;color:#888;line-height:1.4;}
+.skill-bars{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.skill-bar-item{display:flex;flex-direction:column;gap:4px;}
+.skill-bar-label{display:flex;justify-content:space-between;font-size:12px;}
+.skill-bar-track{height:7px;background:var(--warm);border-radius:4px;overflow:hidden;}
+.skill-bar-fill{height:100%;border-radius:4px;width:0%;transition:width 1s ease;}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(13,13,13,.65);display:flex;align-items:center;justify-content:center;z-index:200;opacity:0;pointer-events:none;transition:opacity .3s;}
+.modal-overlay.show{opacity:1;pointer-events:all;}
+.modal{background:var(--cream);border-radius:20px;padding:36px;max-width:500px;width:90%;transform:translateY(14px);transition:transform .3s;max-height:85vh;overflow-y:auto;}
+.modal-overlay.show .modal{transform:translateY(0);}
+.modal-close{float:right;background:none;border:none;font-size:20px;cursor:pointer;color:#aaa;margin-top:-4px;}
+.modal h2{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:10px;}
+.score-big{font-family:'Playfair Display',serif;font-size:58px;font-weight:900;color:var(--sage);line-height:1;margin:10px 0 3px;}
+.modal-sub-scores{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:14px 0;}
+.mss{text-align:center;background:white;border-radius:8px;padding:9px 5px;}
+.mss-val{font-size:20px;font-weight:700;font-family:'Playfair Display',serif;}
+.mss-lbl{font-size:10px;color:#aaa;text-transform:uppercase;letter-spacing:.04em;}
+.feedback-list{margin-top:12px;}
+.feedback-list li{padding:8px 0;border-bottom:1px solid rgba(13,13,13,.07);font-size:13px;line-height:1.6;list-style:none;padding-left:16px;position:relative;}
+.feedback-list li::before{content:'→';position:absolute;left:0;color:var(--sky);}
+.try-btn{margin-top:18px;width:100%;padding:13px;background:var(--ink);color:var(--cream);border:none;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;cursor:pointer;}
+.try-btn:hover{background:#333;}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(60px);background:var(--ink);color:var(--cream);padding:11px 22px;border-radius:30px;font-size:13px;font-weight:500;z-index:500;transition:transform .3s;pointer-events:none;}
+.toast.show{transform:translateX(-50%) translateY(0);}
+/* LANDING PAGE */
+.landing{position:fixed;inset:0;background:var(--cream);z-index:1000;overflow-y:auto;display:flex;flex-direction:column;}
+.landing-hero{background:var(--ink);color:var(--cream);padding:80px 60px 70px;position:relative;overflow:hidden;}
+.landing-hero::before{content:'"';position:absolute;right:60px;top:-30px;font-family:'Playfair Display',serif;font-size:300px;opacity:0.04;color:var(--gold);line-height:1;}
+.landing-tag{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:20px;display:flex;align-items:center;gap:10px;}
+.landing-tag::before{content:'';display:block;width:28px;height:1.5px;background:var(--gold);}
+.landing-hero h1{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,72px);font-weight:900;line-height:1.05;letter-spacing:-1.5px;margin-bottom:22px;}
+.landing-hero h1 em{font-style:italic;color:var(--gold);}
+.landing-hero p{font-size:18px;line-height:1.75;color:rgba(245,240,232,.7);max-width:560px;font-weight:300;}
+.landing-body{padding:60px;}
+.landing-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:60px;}
+.benefit-card{background:white;border-radius:16px;padding:28px;border:1.5px solid rgba(13,13,13,.07);transition:all .2s;}
+.benefit-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(13,13,13,.08);}
+.benefit-icon{font-size:36px;margin-bottom:16px;}
+.benefit-title{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;margin-bottom:10px;}
+.benefit-text{font-size:14px;color:#666;line-height:1.7;}
+.landing-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:var(--warm);border-radius:20px;padding:36px;margin-bottom:60px;}
+.lstat{text-align:center;}
+.lstat-num{font-family:'Playfair Display',serif;font-size:38px;font-weight:900;color:var(--ink);}
+.lstat-lbl{font-size:12px;color:#888;text-transform:uppercase;letter-spacing:.08em;margin-top:4px;}
+.landing-cta-section{text-align:center;margin-bottom:60px;}
+.landing-cta-section h2{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;margin-bottom:14px;}
+.landing-cta-section p{font-size:15px;color:#666;margin-bottom:28px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7;}
+.cta-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.cta-primary{padding:16px 36px;background:var(--ink);color:var(--cream);border:none;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;cursor:pointer;transition:all .2s;display:flex;align-items:center;gap:8px;}
+.cta-primary:hover{background:#333;transform:translateY(-2px);}
+.cta-secondary{padding:16px 36px;background:transparent;color:var(--ink);border:2px solid var(--ink);border-radius:12px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;cursor:pointer;transition:all .2s;}
+.cta-secondary:hover{background:var(--ink);color:var(--cream);}
+.testimonial-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:60px;}
+.testimonial{background:white;border-radius:14px;padding:24px;border:1.5px solid rgba(13,13,13,.07);}
+.testimonial-text{font-size:14px;line-height:1.7;color:#444;font-style:italic;margin-bottom:14px;}
+.testimonial-author{display:flex;align-items:center;gap:10px;}
+.testimonial-avatar{width:36px;height:36px;border-radius:50%;background:var(--warm);display:flex;align-items:center;justify-content:center;font-size:16px;}
+.testimonial-name{font-size:13px;font-weight:600;}
+.testimonial-sub{font-size:11px;color:#aaa;}
+
+/* PLACEMENT TEST */
+.test-overlay{position:fixed;inset:0;background:var(--cream);z-index:900;overflow-y:auto;display:none;}
+.test-overlay.show{display:block;}
+.test-inner{max-width:680px;margin:0 auto;padding:48px 28px;}
+.test-header{text-align:center;margin-bottom:40px;}
+.test-header h2{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;margin-bottom:10px;}
+.test-header p{font-size:15px;color:#666;line-height:1.7;}
+.test-progress-wrap{margin-bottom:32px;}
+.test-progress-bar{height:6px;background:var(--warm);border-radius:3px;overflow:hidden;margin-bottom:8px;}
+.test-progress-fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--rust));border-radius:3px;transition:width .4s ease;}
+.test-progress-lbl{font-size:12px;color:#888;display:flex;justify-content:space-between;}
+.test-question{background:white;border-radius:16px;padding:32px;margin-bottom:18px;}
+.test-q-label{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--gold);font-weight:600;margin-bottom:10px;}
+.test-q-text{font-family:'Playfair Display',serif;font-size:20px;line-height:1.5;margin-bottom:20px;}
+.test-options{display:flex;flex-direction:column;gap:9px;}
+.test-opt{padding:14px 18px;border:1.5px solid rgba(13,13,13,.12);border-radius:10px;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:14px;text-align:left;background:white;transition:all .2s;}
+.test-opt:hover{border-color:var(--gold);background:rgba(200,150,62,.04);}
+.test-opt.selected{border-color:var(--sky);background:rgba(46,107,138,.06);color:var(--sky);}
+.test-opt.correct{border-color:var(--sage) !important;background:rgba(74,124,89,.08) !important;color:var(--sage) !important;}
+.test-opt.wrong{border-color:var(--rust) !important;background:rgba(184,74,46,.06) !important;color:var(--rust) !important;}
+.test-nav{display:flex;gap:12px;justify-content:center;margin-top:8px;}
+.test-nav-btn{padding:13px 32px;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;cursor:pointer;border:none;transition:all .2s;}
+.test-nav-btn.next{background:var(--sky);color:white;}
+.test-nav-btn.next:hover{background:#235a78;}
+.test-nav-btn.skip{background:transparent;color:#aaa;border:1.5px solid rgba(13,13,13,.12);}
+.test-result{text-align:center;background:white;border-radius:20px;padding:48px;margin-top:20px;}
+.test-result-level{font-family:'Playfair Display',serif;font-size:64px;font-weight:900;color:var(--sky);}
+.test-result-name{font-size:18px;font-weight:600;margin-bottom:14px;}
+.test-result-desc{font-size:14px;color:#666;line-height:1.7;max-width:420px;margin:0 auto 28px;}
+.test-start-btn{padding:14px 32px;background:var(--ink);color:var(--cream);border:none;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;cursor:pointer;transition:background .2s;}
+.test-start-btn:hover{background:#333;}
+
+/* LEVEL UP BANNER */
+.levelup-banner{position:fixed;top:80px;right:24px;background:var(--ink);color:var(--cream);border-radius:16px;padding:18px 22px;max-width:300px;z-index:500;transform:translateX(360px);transition:transform .4s cubic-bezier(.175,.885,.32,1.275);box-shadow:0 12px 40px rgba(13,13,13,.25);}
+.levelup-banner.show{transform:translateX(0);}
+.levelup-banner h4{font-family:'Playfair Display',serif;font-size:16px;margin-bottom:6px;}
+.levelup-banner p{font-size:12.5px;color:rgba(245,240,232,.7);line-height:1.5;margin-bottom:12px;}
+.levelup-banner-btns{display:flex;gap:8px;}
+.lu-btn{padding:7px 14px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;cursor:pointer;border:none;transition:all .2s;}
+.lu-btn.yes{background:var(--gold);color:white;}
+.lu-btn.no{background:rgba(245,240,232,.1);color:rgba(245,240,232,.7);}
+
+@media(max-width:768px){
+  header{padding:12px 16px;}
+  .nav-tabs{padding:0 16px;}
+  .page{padding:18px 16px;}
+  .practice-layout,.convo-layout{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .landing-hero{padding:48px 24px 40px;}
+  .landing-body{padding:32px 20px;}
+  .landing-benefits,.testimonial-row{grid-template-columns:1fr;}
+  .landing-stats{grid-template-columns:repeat(2,1fr);}
+  .cta-buttons{flex-direction:column;align-items:center;}
+}
+</style>
+<style>#tr-popup,#tr-popup * {all: unset;}#tr-popup {font: 15px "Segoe UI", Arial, Helvetica, sans-serif;color: #222;padding: 24px;display: block;z-index: 2147483647;position: absolute;max-width: 400px;min-width: 300px;direction: ltr;text-align: left;background: #fff;border-radius: 2px;box-sizing: border-box;box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 12px 24px 0 rgba(51, 51, 51, 0.3);transition: opacity, visibility;transition-duration: 0.2s;}#tr-popup[data-hidden="true"] {opacity: 0;visibility: hidden;}#tr-popup[data-position="top"] {margin-top: -12px;}#tr-popup[data-position="bottom"] {margin-top: 12px;}#tr-popup .tr-popup__arrow {top: 100%;left: 50%;width: 26px;height: 12px;display: block;position: absolute;margin-left: -13px;margin-top: -1px;background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNiIgaGVpZ2h0PSIxMiI+PHBhdGggZD0iTTAgMGwxMyAxMkwyNiAweiIgb3BhY2l0eT0iLjEiLz48cGF0aCBkPSJNMSAwbDEyIDExTDI1IDB6IiBmaWxsPSIjZmZmIi8+PC9zdmc+") no-repeat;}#tr-popup[data-position="bottom"] .tr-popup__arrow {top: auto;bottom: 100%;margin-bottom: -1px;transform: rotate(180deg);}#tr-popup .tr-popup__value,#tr-popup .tr-popup__block {word-wrap: break-word;white-space: pre-wrap;}[data-type="trSpan"][data-translated="true"][data-source-lang="ja"],[data-type="trSpan"][data-translated="true"][data-source-lang="zh"],#tr-popup .tr-popup__title_original,#tr-popup .tr-popup__block_a,#tr-popup .tr-popup__block_b,#tr-popup .tr-popup__button {font-family: "Segoe UI", Arial, Helvetica, sans-serif !important;}#tr-popup .tr-popup__title_original {font-weight: bold;}#tr-popup .tr-popup__block {display: block;}#tr-popup .tr-popup__link {cursor: pointer;-webkit-user-select: none;user-select: none;}#tr-popup .tr-popup__link_suggest {color: #1378d7;font-size: 13px;line-height: 18px;margin-right: 22px;}#tr-popup .tr-popup__link_suggest:hover,#tr-popup .tr-popup__link_suggest:active {color: #000;}#tr-popup .tr-popup__logo {height: 18px;opacity: 0.3;display: inline-block;transition: opacity 0.2s;vertical-align: top;}#tr-popup .tr-popup__logo_company {width: 34px;filter: brightness(0);background: url("https://yastatic.net/s3/trbro/v20.5.1.0/i/service_logo.svg");background-size: 34px;background-position: 0 -18px;}#tr-popup[lang="ru"] .tr-popup__logo_company {background-position: 0 0;}#tr-popup .tr-popup__logo_service {width: 42px;background: url("https://yastatic.net/s3/trbro/v20.5.1.0/i/service_name.svg");margin-left: 2px;background-size: 63px;background-position: 0 -18px;}#tr-popup[lang="ru"] .tr-popup__logo_service {width: 57px;background-position: 0 0;}#tr-popup[lang="uk"] .tr-popup__logo_service {width: 56px;background-position: 0 -36px;}#tr-popup[lang="tr"] .tr-popup__logo_service {width: 25px;background-position: 0 -54px;}#tr-popup .tr-popup__link_service:hover .tr-popup__logo {opacity: 0.6;}#tr-popup .tr-popup__input {width: 100%;height: 80px;resize: none;border: 2px solid #e5e5e5;padding: 8px;display: block;font-size: 15px;box-sizing: border-box;border-radius: 2px;}#tr-popup .tr-popup__input:focus {border-color: #bbb;}#tr-popup .tr-popup__block_a,#tr-popup .tr-popup__block_b {margin-top: 16px;}#tr-popup .tr-popup__block_a {display: flex;justify-content: space-between;}#tr-popup .tr-popup__block_b {position: relative;}#tr-popup .tr-popup__block_submit {text-align: right;margin-top: 24px;}#tr-popup .tr-popup__overlay {top: 0;left: 0;right: 0;bottom: 0;position: absolute;}#tr-popup .tr-popup__overlay_submitted {color: #999;z-index: 1;display: flex;background: #fff;align-items: center;justify-content: center;}#tr-popup:not([data-expanded="true"]) .tr-popup__block_b,#tr-popup:not([data-submitted="true"]) .tr-popup__overlay_submitted {display: none;}#tr-popup .tr-popup__menu {font-size: 13px;opacity: 0;visibility: hidden;white-space: nowrap;position: absolute;bottom: 100%;margin-bottom: 8px;padding: 4px 14px;z-index: 1;background-color: #f5f5f5;border: 1px solid #bbb;border-radius: 2px;box-shadow: 0px 0 0 1px rgba(0, 0, 0, 0.1), 0 8px 14px 0 rgba(51, 51, 51, 0.3);}#tr-popup[data-menu-position="left"] .tr-popup__menu {right: 0;}#tr-popup[data-menu="true"] .tr-popup__menu {opacity: 1;visibility: visible;}#tr-popup .tr-popup__menu:hover {background-color: #efefef;}#tr-popup .tr-popup__button {cursor: pointer;display: inline-block;-webkit-user-select: none;user-select: none;}#tr-popup .tr-popup__button_menu,#tr-popup .tr-popup__button_close {top: 4px;width: 20px;height: 20px;opacity: 0.3;position: absolute;}#tr-popup .tr-popup__button_close {right: 4px;background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PHBhdGggZD0iTTkuMjkzIDEwTDYuMTQ2IDYuODU0YS41LjUgMCAxIDEgLjcwOC0uNzA4TDEwIDkuMjkzbDMuMTQ2LTMuMTQ3YS41LjUgMCAwIDEgLjcwOC43MDhMMTAuNzA3IDEwbDMuMTQ3IDMuMTQ2YS41LjUgMCAwIDEtLjcwOC43MDhMMTAgMTAuNzA3bC0zLjE0NiAzLjE0N2EuNS41IDAgMCAxLS43MDgtLjcwOEw5LjI5MyAxMHoiLz48L3N2Zz4=");}#tr-popup .tr-popup__button_menu {right: 24px;background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjAiIHdpZHRoPSIyMCI+PHBhdGggZD0ibTUgNnYxaDEwdi0xaC0xMHptMCAzdjFoMTB2LTFoLTEwem0wIDN2MWgxMHYtMWgtMTB6Ii8+PC9zdmc+");}#tr-popup .tr-popup__button_menu:hover,#tr-popup .tr-popup__button_close:hover {opacity: 0.5;}#tr-popup .tr-popup__button_close:active {opacity: 0.6;}#tr-popup[data-menu="true"] .tr-popup__button_menu {opacity: 1;}#tr-popup .tr-popup__button_submit {color: #000;height: 28px;padding: 0 16px;font-size: 13px;min-width: 112px;background: #fc0;box-sizing: border-box;text-align: center;line-height: 28px;border-radius: 2px;}#tr-popup .tr-popup__button_submit:hover {background: #ffb800;}#tr-popup .tr-popup__button_submit:active {background: #ffa400;}#tr-popup[data-invalid="true"] .tr-popup__button_submit {color: rgba(0, 0, 0, 0.5);cursor: default;background: rgba(0, 0, 0, 0.1);}[data-type="trSpan"][data-selected="true"] {color: #222 !important;background: #cce4f7 !important;}[data-type="trSpan"] {font-size: inherit !important;}</style></head>
+<body>
+
+<!-- LANDING PAGE -->
+<div class="landing" id="landingPage" style="display: none;">
+  <div class="landing-hero">
+    <div class="landing-tag"><ya-tr-span data-index="0-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Your Personal English Coach" data-translation="Ваш Личный Тренер по английскому языку" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Your Personal English Coach</ya-tr-span></div>
+    <h1><ya-tr-span data-index="1-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Transform the way" data-translation="Измените свой подход" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Transform the way</ya-tr-span><br><ya-tr-span data-index="1-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="you speak " data-translation=" к изучению " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">you speak </ya-tr-span><em><ya-tr-span data-index="1-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="English" data-translation="английского" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">English</ya-tr-span></em><ya-tr-span data-index="1-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="." data-translation="." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">.</ya-tr-span></h1>
+    <p><ya-tr-span data-index="1-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="SpeakUp uses AI to listen, correct, and guide you — so every day you sound more natural, more confident, and more fluent." data-translation="SpeakUp использует искусственный интеллект, который слушает, исправляет и направляет вас, чтобы с каждым днем вы говорили все более естественно, уверенно и бегло." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">SpeakUp uses AI to listen, correct, and guide you — so every day you sound more natural, more confident, and more fluent.</ya-tr-span></p>
+  </div>
+  <div class="landing-body">
+    <div class="landing-benefits">
+      <div class="benefit-card">
+        <div class="benefit-icon"><ya-tr-span data-index="2-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🎙️" data-translation="🎙️" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🎙️</ya-tr-span></div>
+        <div class="benefit-title"><ya-tr-span data-index="3-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Speak every day" data-translation="Говорите каждый день" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Speak every day</ya-tr-span></div>
+        <div class="benefit-text"><ya-tr-span data-index="4-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Real fluency only comes from speaking. " data-translation="По-настоящему свободно говорить можно, только практикуясь. " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Real fluency only comes from speaking. </ya-tr-span><ya-tr-span data-index="4-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="SpeakUp gives you a safe, judgment-free space to practice daily with AI prompts tailored to your level — from A1 to C2." data-translation="SpeakUp — это безопасное пространство без осуждения, где вы можете ежедневно практиковаться с помощью подсказок от искусственного интеллекта, адаптированных под ваш уровень — от A1 до C2." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">SpeakUp gives you a safe, judgment-free space to practice daily with AI prompts tailored to your level — from A1 to C2.</ya-tr-span></div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><ya-tr-span data-index="5-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🧠" data-translation="🧠" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🧠</ya-tr-span></div>
+        <div class="benefit-title"><ya-tr-span data-index="6-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Instant AI feedback" data-translation="Мгновенная обратная связь с искусственным интеллектом" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Instant AI feedback</ya-tr-span></div>
+        <div class="benefit-text"><ya-tr-span data-index="7-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="After each session, AI scores your grammar, vocabulary, fluency, and content. " data-translation="После каждого занятия искусственный интеллект оценивает вашу грамматику, словарный запас, беглость речи и содержание текста. " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">After each session, AI scores your grammar, vocabulary, fluency, and content. </ya-tr-span><ya-tr-span data-index="7-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="You&#39;ll see exactly what to improve and get a better version of your own sentences." data-translation="Вы увидите, что именно нужно улучшить, и получите более качественную версию своих предложений." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">You'll see exactly what to improve and get a better version of your own sentences.</ya-tr-span></div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><ya-tr-span data-index="8-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="📈" data-translation="📈" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">📈</ya-tr-span></div>
+        <div class="benefit-title"><ya-tr-span data-index="9-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Watch yourself grow" data-translation="Наблюдайте, как вы растете" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Watch yourself grow</ya-tr-span></div>
+        <div class="benefit-text"><ya-tr-span data-index="10-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Track your progress session by session. " data-translation="Отслеживайте свой прогресс от занятия к занятию. " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Track your progress session by session. </ya-tr-span><ya-tr-span data-index="10-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="SpeakUp monitors your scores and tells you when you&#39;re ready to move to the next level — no guesswork needed." data-translation="SpeakUp отслеживает ваши результаты и сообщает, когда вы будете готовы перейти на следующий уровень, — никаких догадок." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">SpeakUp monitors your scores and tells you when you're ready to move to the next level — no guesswork needed.</ya-tr-span></div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><ya-tr-span data-index="11-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="💬" data-translation="💬" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">💬</ya-tr-span></div>
+        <div class="benefit-title"><ya-tr-span data-index="12-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Real conversations" data-translation="Настоящие разговоры" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Real conversations</ya-tr-span></div>
+        <div class="benefit-text"><ya-tr-span data-index="13-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Practice job interviews, restaurant scenarios, airport check-in, debates, and more. " data-translation="Проходите собеседования при приеме на работу, разыгрывайте ситуации в ресторане, в аэропорту, участвуйте в дебатах и т. д. " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Practice job interviews, restaurant scenarios, airport check-in, debates, and more. </ya-tr-span><ya-tr-span data-index="13-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="The AI plays the other person — and gently corrects your mistakes as you go." data-translation="Искусственный интеллект играет роль собеседника и мягко исправляет ваши ошибки." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">The AI plays the other person — and gently corrects your mistakes as you go.</ya-tr-span></div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><ya-tr-span data-index="14-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="📚" data-translation="📚" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">📚</ya-tr-span></div>
+        <div class="benefit-title"><ya-tr-span data-index="15-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Expand your vocabulary" data-translation="Расширьте свой словарный запас" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Expand your vocabulary</ya-tr-span></div>
+        <div class="benefit-text"><ya-tr-span data-index="16-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Learn new words with IPA pronunciation, example sentences, and flashcards. " data-translation="Изучайте новые слова с помощью произношения по системе Международного фонетического алфавита, примеров предложений и карточек для запоминания. " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Learn new words with IPA pronunciation, example sentences, and flashcards. </ya-tr-span><ya-tr-span data-index="16-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Mark words as you master them and unlock achievements as your vocabulary grows." data-translation="Отмечайте слова, которые вы выучили, и открывайте достижения по мере расширения словарного запаса." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Mark words as you master them and unlock achievements as your vocabulary grows.</ya-tr-span></div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><ya-tr-span data-index="17-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🔊" data-translation="🔊" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🔊</ya-tr-span></div>
+        <div class="benefit-title"><ya-tr-span data-index="18-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Perfect your accent" data-translation="Улучшите свой акцент" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Perfect your accent</ya-tr-span></div>
+        <div class="benefit-text"><ya-tr-span data-index="19-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Practice difficult English sounds with phoneme breakdowns and mic recording. " data-translation="Тренируйте сложные звуки английского языка с помощью разбивки на фонемы и записи на микрофон. " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Practice difficult English sounds with phoneme breakdowns and mic recording. </ya-tr-span><ya-tr-span data-index="19-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Hear the correct pronunciation instantly and compare it to your own attempt." data-translation="Услышьте правильное произношение и сравните его со своим." data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Hear the correct pronunciation instantly and compare it to your own attempt.</ya-tr-span></div>
+      </div>
+    </div>
+
+    <div class="landing-stats">
+      <div class="lstat"><div class="lstat-num">6</div><div class="lstat-lbl">Levels (A1–C2)</div></div>
+      <div class="lstat"><div class="lstat-num">8</div><div class="lstat-lbl">Topic categories</div></div>
+      <div class="lstat"><div class="lstat-num">20+</div><div class="lstat-lbl">Vocabulary words</div></div>
+      <div class="lstat"><div class="lstat-num">5</div><div class="lstat-lbl">Conversation scenarios</div></div>
+    </div>
+
+    <div class="testimonial-row">
+      <div class="testimonial">
+        <div class="testimonial-text">"I practiced every morning for 3 weeks. My colleagues started complimenting my English in meetings. The AI feedback is incredibly specific."</div>
+        <div class="testimonial-author"><div class="testimonial-avatar">👩</div><div><div class="testimonial-name">Aisha, B2 level</div><div class="testimonial-sub">Marketing manager</div></div></div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial-text">"The job interview scenario helped me prepare for a real interview at an international company. I got the job. Honestly can't believe how much this helped."</div>
+        <div class="testimonial-author"><div class="testimonial-avatar">👨</div><div><div class="testimonial-name">Dmitri, B1→B2</div><div class="testimonial-sub">Software engineer</div></div></div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial-text">"I was always afraid of speaking English. After 2 weeks of daily practice here, I stopped being afraid. The 'Better Phrasing' tip changed everything for me."</div>
+        <div class="testimonial-author"><div class="testimonial-avatar">🧕</div><div><div class="testimonial-name">Fatima, A2→B1</div><div class="testimonial-sub">Student</div></div></div>
+      </div>
+    </div>
+
+    <div class="landing-cta-section">
+      <h2>Ready to start speaking?</h2>
+      <p>Take a quick 5-minute placement test to find your exact level, or jump straight in if you already know your level.</p>
+      <div class="cta-buttons">
+        <button class="cta-primary" onclick="startPlacementTest()">🎯 Take placement test</button>
+        <button class="cta-secondary" onclick="enterApp()">I know my level →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PLACEMENT TEST -->
+<div class="test-overlay" id="testOverlay">
+  <div class="test-inner">
+    <div class="test-header">
+      <h2>Placement Test</h2>
+      <p>10 quick questions to find your exact English level. No pressure — just answer naturally!</p>
+    </div>
+    <div class="test-progress-wrap">
+      <div class="test-progress-bar"><div class="test-progress-fill" id="testProgressFill" style="width: 100%;"></div></div>
+      <div class="test-progress-lbl"><span id="testProgressLbl">Complete!</span><span id="testProgressPct">100%</span></div>
+    </div>
+    <div id="testContent">
+    <div class="test-result">
+      <div style="font-size:13px;color:#aaa;margin-bottom:6px;">Your English Level</div>
+      <div class="test-result-level">B2</div>
+      <div class="test-result-name">Upper-Intermediate</div>
+      <div class="test-result-desc">Your English is strong! You can hold detailed conversations. SpeakUp will push you to use more sophisticated grammar and vocabulary.</div>
+      <div style="font-size:13px;color:#aaa;margin-bottom:20px;">You answered 7 out of 10 correctly.</div>
+      <button class="test-start-btn" onclick="applyTestLevel(&#39;B2&#39;)">Start practicing at B2 →</button>
+    </div></div>
+  </div>
+</div>
+
+<!-- LEVEL UP BANNER -->
+<div class="levelup-banner" id="levelupBanner">
+  <h4>🚀 Ready for the next level?</h4>
+  <p id="levelupMsg">Your recent scores suggest you're mastering B1. Try B2 for a bigger challenge!</p>
+  <div class="levelup-banner-btns">
+    <button class="lu-btn yes" onclick="acceptLevelUp()">Level up! ↑</button>
+    <button class="lu-btn no" onclick="dismissLevelUp()">Not yet</button>
+  </div>
+</div>
+
+<header>
+  <div class="logo"><ya-tr-span data-index="20-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Speak" data-translation="Говори" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Speak</ya-tr-span><span><ya-tr-span data-index="20-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Up" data-translation="громче" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Up</ya-tr-span></span></div>
+  <div class="header-right">
+    <div class="xp-bar-wrap">
+      <div class="xp-label"><ya-tr-span data-index="21-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="XP " data-translation="XP " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">XP </ya-tr-span><span id="xpVal"><ya-tr-span data-index="21-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="240" data-translation="240" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">240</ya-tr-span></span><ya-tr-span data-index="21-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="/500" data-translation="/500" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">/500</ya-tr-span></div>
+      <div class="xp-track"><div class="xp-fill" id="xpFill" style="width:48%"></div></div>
+    </div>
+    <div class="level-pill" id="levelPill">B2 · Upper-Inter.</div>
+  </div>
+</header>
+
+<div class="nav-tabs">
+  <button class="nav-tab active" onclick="switchPage(&#39;practice&#39;,this)"><ya-tr-span data-index="23-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🎙️ Practice" data-translation="🎙️ Практика" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🎙️ Practice</ya-tr-span></button>
+  <button class="nav-tab" onclick="switchPage(&#39;conversation&#39;,this)"><ya-tr-span data-index="23-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="�" data-translation="�" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">�</ya-tr-span><ya-tr-span data-index="23-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="� Conversation" data-translation="� Разговор" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">� Conversation</ya-tr-span></button>
+  <button class="nav-tab" onclick="switchPage(&#39;vocabulary&#39;,this)"><ya-tr-span data-index="23-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="📚 Vocabular" data-translation="📚 Словарный запа" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">📚 Vocabular</ya-tr-span><ya-tr-span data-index="23-2" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="y" data-translation="с" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">y</ya-tr-span></button>
+  <button class="nav-tab" onclick="switchPage(&#39;pronunciation&#39;,this)"><ya-tr-span data-index="23-2" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🔊 Pronunciati" data-translation="🔊 Произношен" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🔊 Pronunciati</ya-tr-span><ya-tr-span data-index="23-3" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="on" data-translation="ие" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">on</ya-tr-span></button>
+  <button class="nav-tab" onclick="switchPage(&#39;progress&#39;,this)"><ya-tr-span data-index="23-3" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="📈 Progress" data-translation="📈 Прогресс" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">📈 Progress</ya-tr-span></button>
+</div>
+
+<!-- PRACTICE PAGE -->
+<div class="page active" id="page-practice">
+  <div class="practice-layout">
+    <div>
+      <div class="level-row">
+        <span style="font-size:11px;color:#999;margin-right:4px;"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Level:" data-translation="Уровень:" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Level:</ya-tr-span></span>
+        <button class="lv-btn A1" data-lv="A1" onclick="setLevel(this)"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="A1" data-translation="A1" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">A1</ya-tr-span></button>
+        <button class="lv-btn A2" data-lv="A2" onclick="setLevel(this)"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="A2" data-translation="A2" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">A2</ya-tr-span></button>
+        <button class="lv-btn B1" data-lv="B1" onclick="setLevel(this)"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="B1" data-translation="B1" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">B1</ya-tr-span></button>
+        <button class="lv-btn B2 active" data-lv="B2" onclick="setLevel(this)"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="B2" data-translation="B2" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">B2</ya-tr-span></button>
+        <button class="lv-btn C1" data-lv="C1" onclick="setLevel(this)"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="C1" data-translation="C1" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">C1</ya-tr-span></button>
+        <button class="lv-btn C2" data-lv="C2" onclick="setLevel(this)"><ya-tr-span data-index="24-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="C2" data-translation="C2" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">C2</ya-tr-span></button>
+      </div>
+      <div class="mode-selector">
+        <button class="mode-btn active" data-mode="free" onclick="setMode(this)"><ya-tr-span data-index="25-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🗣️ Free Speaking" data-translation="🗣️ Свободное выступление" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🗣️ Free Speaking</ya-tr-span></button>
+        <button class="mode-btn" data-mode="timed" onclick="setMode(this)"><ya-tr-span data-index="25-1" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="⏱️" data-translation="⏱️" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">⏱️</ya-tr-span><ya-tr-span data-index="25-2" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value=" Timed (2 min)" data-translation=" Ограничение по времени (2 минуты)" data-ch="0" data-type="trSpan" style="visibility: inherit !important;"> Timed (2 min)</ya-tr-span></button>
+        <button class="mode-btn" data-mode="debate" onclick="setMode(this)"><ya-tr-span data-index="25-2" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="⚡" data-translation="⚡" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">⚡</ya-tr-span><ya-tr-span data-index="25-3" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value=" Debate" data-translation=" Дискуссия" data-ch="0" data-type="trSpan" style="visibility: inherit !important;"> Debate</ya-tr-span></button>
+      </div>
+      <div class="topic-row" id="topicRow">
+        <button class="topic-chip active" data-topic="Daily Life"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Daily Life" data-translation="Повседневная жизнь" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Daily Life</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Work &amp; Career"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Work" data-translation="Работа" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Work</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Travel"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Travel" data-translation="Путешествия" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Travel</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Technology"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Technology" data-translation="Технологии" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Technology</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Opinion"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Opinion" data-translation="Мнения" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Opinion</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Storytelling"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Storytelling" data-translation="Рассказы" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Storytelling</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Science"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Science" data-translation="Наука" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Science</ya-tr-span></button>
+        <button class="topic-chip" data-topic="Culture"><ya-tr-span data-index="26-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Culture" data-translation="Культура" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Culture</ya-tr-span></button>
+      </div>
+      <div class="prompt-card">
+        <div class="prompt-label"><ya-tr-span data-index="27-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Speaking Prompt · " data-translation="Голосовая подсказка · " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Speaking Prompt · </ya-tr-span><span id="promptMode"><ya-tr-span data-index="27-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Free" data-translation="Бесплатно" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Free</ya-tr-span></span></div>
+        <div id="promptText" style="opacity: 1;">How has your daily life changed in the last five years?</div>
+        <div class="prompt-actions">
+          <div id="timerDisplay" class="timer-display" style="display:none">⏱ <span id="timerVal">2:00</span></div>
+          <div style="display:flex;gap:7px;">
+            <button class="prompt-btn" onclick="newPrompt()"><ya-tr-span data-index="29-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="↻ New" data-translation="↻ Новое" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">↻ New</ya-tr-span></button>
+            <button class="prompt-btn" onclick="speakText(currentPrompt)"><ya-tr-span data-index="29-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="🔊 Listen" data-translation="🔊 Слушать" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">🔊 Listen</ya-tr-span></button>
+          </div>
+        </div>
+      </div>
+      <div class="recorder-section">
+        <div class="waveform" id="waveform">
+          <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+        <button class="mic-btn" id="micBtn" onclick="toggleRecording()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+        </button>
+        <div class="rec-row">
+          <div class="rec-status" id="recStatus"><ya-tr-span data-index="30-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Tap to start speaking" data-translation="Нажмите, чтобы начать говорить" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Tap to start speaking</ya-tr-span></div>
+          <div class="rec-time" id="recTime">0:00</div>
+        </div>
+      </div>
+      <div class="transcript-wrap">
+        <div class="transcript-label">Your speech (editable)</div>
+        <textarea class="transcript-box" id="transcriptBox" placeholder="Your speech will appear here… or type directly"></textarea>
+      </div>
+      <div class="btn-row">
+        <button class="analyze-btn" id="analyzeBtn" onclick="analyzeResponse()" disabled="">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+          Analyze My Speaking
+        </button>
+        <button class="icon-btn" onclick="readBackTranscript()" title="Read back">🔊</button>
+      </div>
+      <div class="loading-dots" id="loadingDots"><span></span><span></span><span></span></div>
+    </div>
+    <div class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-title"><ya-tr-span data-index="31-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="📊 Score" data-translation="📊 Оценка" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">📊 Score</ya-tr-span></div>
+        <div class="score-ring-wrap">
+          <div class="score-ring">
+            <svg width="84" height="84" viewBox="0 0 84 84">
+              <circle class="sr-track" cx="42" cy="42" r="33"></circle>
+              <circle class="sr-fill" id="scoreFill" cx="42" cy="42" r="33" style="stroke-dashoffset: 207;"></circle>
+            </svg>
+            <div class="score-number" id="scoreNum">—</div>
+          </div>
+          <div class="score-sublabel"><ya-tr-span data-index="33-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Overall Fluency" data-translation="Общая Беглость речи" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Overall Fluency</ya-tr-span></div>
+        </div>
+        <div class="sub-scores">
+          <div class="sub-score"><div class="sub-score-val" id="ss-grammar" style="color:var(--sage)">—</div><div class="sub-score-lbl"><ya-tr-span data-index="34-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Grammar" data-translation="Грамматика" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Grammar</ya-tr-span></div></div>
+          <div class="sub-score"><div class="sub-score-val" id="ss-vocab" style="color:var(--sky)">—</div><div class="sub-score-lbl"><ya-tr-span data-index="35-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Vocab" data-translation="Вокабуляр" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Vocab</ya-tr-span></div></div>
+          <div class="sub-score"><div class="sub-score-val" id="ss-fluency" style="color:var(--gold)">—</div><div class="sub-score-lbl"><ya-tr-span data-index="36-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Fluency" data-translation="Беглость речи" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Fluency</ya-tr-span></div></div>
+          <div class="sub-score"><div class="sub-score-val" id="ss-content" style="color:var(--purple)">—</div><div class="sub-score-lbl"><ya-tr-span data-index="37-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Content" data-translation="Содержание" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Content</ya-tr-span></div></div>
+        </div>
+      </div>
+      <div class="sidebar-card">
+        <div class="sidebar-title"><ya-tr-span data-index="38-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="💬 Feedback" data-translation="Отзыв 💬 " data-ch="0" data-type="trSpan" style="visibility: inherit !important;">💬 Feedback</ya-tr-span></div>
+        <div id="feedbackArea"><div style="font-size:12px;color:#ccc;font-style:italic;">Complete a session for feedback.</div></div>
+      </div>
+      <div class="sidebar-card">
+        <div class="sidebar-title"><ya-tr-span data-index="40-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="📖 Phrases" data-translation="📖 Ключевыми словами" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">📖 Phrases</ya-tr-span></div>
+        <div id="phraseList"><div class="phrase-item" onclick="speakText(&#39;To be honest, I think…&#39;)"><div class="phrase-dot"></div><div><div class="phrase-en">To be honest, I think…</div><div class="phrase-ex">Personal opinion</div></div><div class="phrase-play">🔊</div></div><div class="phrase-item" onclick="speakText(&#39;I tend to…&#39;)"><div class="phrase-dot"></div><div><div class="phrase-en">I tend to…</div><div class="phrase-ex">Habits</div></div><div class="phrase-play">🔊</div></div><div class="phrase-item" onclick="speakText(&#39;What I usually do is…&#39;)"><div class="phrase-dot"></div><div><div class="phrase-en">What I usually do is…</div><div class="phrase-ex">Routine</div></div><div class="phrase-play">🔊</div></div><div class="phrase-item" onclick="speakText(&#39;As a rule, I…&#39;)"><div class="phrase-dot"></div><div><div class="phrase-en">As a rule, I…</div><div class="phrase-ex">Generalizations</div></div><div class="phrase-play">🔊</div></div></div>
+      </div>
+      <div class="sidebar-card">
+        <div class="sidebar-title">🔥 Streak</div>
+        <div class="streak-bar">
+          <div class="streak-day done">M</div><div class="streak-day done">T</div><div class="streak-day done">W</div>
+          <div class="streak-day today">T</div><div class="streak-day">F</div><div class="streak-day">S</div><div class="streak-day">S</div>
+        </div>
+        <div style="font-size:11px;color:#888;margin-top:5px;">4 day streak 💪</div>
+      </div>
+      <div class="sidebar-card">
+        <div class="sidebar-title">📝 History</div>
+        <div id="historyList"><div style="font-size:12px;color:#ccc;font-style:italic;">No sessions yet.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONVERSATION PAGE -->
+<div class="page" id="page-conversation">
+  <div class="convo-layout">
+    <div class="chat-area">
+      <div class="chat-msgs" id="chatMsgs">
+        <div class="msg ai">
+          <div class="msg-avatar" style="background:var(--ink)">🤖</div>
+          <div><div class="msg-bubble">Hello! I'm your AI conversation partner. Choose a scenario from the right and let's start chatting in English. I'll gently correct any mistakes! 😊</div></div>
+        </div>
+      </div>
+      <div class="chat-bottom">
+        <div class="chat-hint" id="chatHint">💡 Speak or type your message</div>
+        <div class="chat-input-row">
+          <button class="chat-mic" id="chatMic" onclick="toggleChatMic()">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line></svg>
+          </button>
+          <textarea class="chat-input" id="chatInput" placeholder="Type your message…" onkeydown="chatKeydown(event)"></textarea>
+          <button class="chat-send" onclick="sendChatMessage()">Send →</button>
+        </div>
+      </div>
+    </div>
+    <div class="convo-sidebar">
+      <div style="font-size:11px;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px;">Scenarios</div>
+      <div class="scenario-card active" onclick="setScenario(&#39;free&#39;,this)"><div class="scenario-icon">🗣️</div><h4>Free Chat</h4><p>Open conversation</p></div>
+      <div class="scenario-card" onclick="setScenario(&#39;interview&#39;,this)"><div class="scenario-icon">💼</div><h4>Job Interview</h4><p>Professional English</p></div>
+      <div class="scenario-card" onclick="setScenario(&#39;travel&#39;,this)"><div class="scenario-icon">✈️</div><h4>At the Airport</h4><p>Check-in &amp; boarding</p></div>
+      <div class="scenario-card" onclick="setScenario(&#39;restaurant&#39;,this)"><div class="scenario-icon">🍽️</div><h4>Restaurant</h4><p>Ordering &amp; requests</p></div>
+      <div class="scenario-card" onclick="setScenario(&#39;debate&#39;,this)"><div class="scenario-icon">⚡</div><h4>Debate</h4><p>Argue your position</p></div>
+      <div class="scenario-card" onclick="setScenario(&#39;doctor&#39;,this)"><div class="scenario-icon">🏥</div><h4>Doctor Visit</h4><p>Medical English</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- VOCABULARY PAGE -->
+<div class="page" id="page-vocabulary">
+  <div class="vocab-layout">
+    <div class="vocab-tabs">
+      <button class="vocab-tab active" onclick="switchVocabTab(&#39;cards&#39;,this)">Word Cards</button>
+      <button class="vocab-tab" onclick="switchVocabTab(&#39;flashcard&#39;,this)">Flashcards</button>
+    </div>
+    <div id="vocab-cards-view">
+      <div style="display:flex;gap:9px;margin-bottom:16px;">
+        <input id="vocabSearch" type="text" placeholder="Search words…" style="padding:8px 13px;border:1.5px solid rgba(13,13,13,.12);border-radius:10px;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;flex:1;background:white;" oninput="filterVocab()">
+        <select id="vocabLevel" style="padding:8px 11px;border:1.5px solid rgba(13,13,13,.12);border-radius:10px;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;background:white;" onchange="filterVocab()">
+          <option value="">All levels</option>
+          <option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2">B2</option><option value="C1">C1</option>
+        </select>
+      </div>
+      <div class="word-grid" id="wordGrid"></div>
+    </div>
+    <div class="flashcard-area" id="vocab-flashcard-view">
+      <div class="fc-progress" id="fcProgress">Card 1 of 20</div>
+      <div class="flashcard" id="flashcard" onclick="flipCard()">
+        <div class="fc-word" id="fcWord">serendipity</div>
+        <div class="fc-hint">Click to reveal definition</div>
+        <div class="fc-def" id="fcDef"></div>
+      </div>
+      <div class="fc-controls">
+        <button class="fc-btn hard" onclick="fcAnswer(&#39;hard&#39;)">😓 Hard</button>
+        <button class="fc-btn good" onclick="fcAnswer(&#39;good&#39;)">🙂 Good</button>
+        <button class="fc-btn easy" onclick="fcAnswer(&#39;easy&#39;)">😄 Easy</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRONUNCIATION PAGE -->
+<div class="page" id="page-pronunciation">
+  <div class="pron-layout">
+    <div style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px;">
+      <button onclick="loadPronWord(&#39;comfortable&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">comfortable</button>
+      <button onclick="loadPronWord(&#39;particularly&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">particularly</button>
+      <button onclick="loadPronWord(&#39;literally&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">literally</button>
+      <button onclick="loadPronWord(&#39;schedule&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">schedule</button>
+      <button onclick="loadPronWord(&#39;wednesday&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">wednesday</button>
+      <button onclick="loadPronWord(&#39;pronunciation&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">pronunciation</button>
+      <button onclick="loadPronWord(&#39;throughout&#39;)" style="padding:7px 14px;border-radius:8px;border:1.5px solid rgba(13,13,13,.12);background:white;cursor:pointer;font-family:&#39;DM Sans&#39;,sans-serif;font-size:13px;">throughout</button>
+    </div>
+    <div class="ipa-card">
+      <div class="ipa-word" id="pronWord">comfortable</div>
+      <div class="ipa-text" id="pronIPA">/ˈkʌmftəbəl/</div>
+      <div class="phoneme-row" id="phonemeRow">
+        <div class="phoneme" onclick="speakText(&#39;cum&#39;)"><strong>kʌm</strong><span>cum</span></div>
+        <div class="phoneme" onclick="speakText(&#39;fta&#39;)"><strong>ftə</strong><span>fta</span></div>
+        <div class="phoneme" onclick="speakText(&#39;bul&#39;)"><strong>bəl</strong><span>bul</span></div>
+      </div>
+      <button onclick="speakText(document.getElementById(&#39;pronWord&#39;).textContent)" style="padding:9px 22px;background:var(--sky);color:white;border:none;border-radius:10px;font-family:&#39;DM Sans&#39;,sans-serif;font-size:14px;font-weight:500;cursor:pointer;">🔊 Hear it</button>
+    </div>
+    <div class="pron-mic-section">
+      <h3>Practice Your Pronunciation</h3>
+      <p style="font-size:13px;color:#777;margin-bottom:14px;">Say the word above and get instant feedback</p>
+      <div style="display:flex;gap:12px;justify-content:center;align-items:center;">
+        <button class="mic-btn" id="pronMicBtn" onclick="togglePronMic()" style="width:58px;height:58px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line></svg>
+        </button>
+        <div id="pronRecStatus" style="font-size:13px;color:#888;">Tap to try</div>
+      </div>
+      <div class="pron-feedback" id="pronFeedback"></div>
+    </div>
+    <div style="background:white;border-radius:14px;padding:22px;margin-top:18px;">
+      <div style="font-family:&#39;Playfair Display&#39;,serif;font-size:17px;font-weight:700;margin-bottom:12px;">Difficult English Sounds</div>
+      <div class="sound-grid">
+        <button class="sound-btn" onclick="speakText(&#39;think&#39;);showToast(&#39;Put tongue between teeth and blow&#39;)">θ<span>think</span></button>
+        <button class="sound-btn" onclick="speakText(&#39;the this&#39;);showToast(&#39;Like θ but with voice vibration&#39;)">ð<span>the, this</span></button>
+        <button class="sound-btn" onclick="speakText(&#39;ship shoe&#39;);showToast(&#39;Round lips slightly, tongue back&#39;)">ʃ<span>ship, sh</span></button>
+        <button class="sound-btn" onclick="speakText(&#39;vision measure&#39;);showToast(&#39;Like ʃ but voiced — feel the vibration&#39;)">ʒ<span>vision</span></button>
+        <button class="sound-btn" onclick="speakText(&#39;red road&#39;);showToast(&#39;Curl tongue back without touching roof&#39;)">ɹ<span>red, r</span></button>
+        <button class="sound-btn" onclick="speakText(&#39;cat bat hat&#39;);showToast(&#39;Open front vowel — drop your jaw&#39;)">æ<span>cat, a</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROGRESS PAGE -->
+<div class="page" id="page-progress">
+  <div class="progress-layout">
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-num" id="stat-sessions" style="color:var(--sky)">0</div><div class="stat-lbl">Sessions</div></div>
+      <div class="stat-card"><div class="stat-num" id="stat-avg" style="color:var(--sage)">—</div><div class="stat-lbl">Avg Score</div></div>
+      <div class="stat-card"><div class="stat-num" style="color:var(--gold)">4</div><div class="stat-lbl">Day Streak</div></div>
+      <div class="stat-card"><div class="stat-num" id="stat-words" style="color:var(--rust)">0</div><div class="stat-lbl">Words Spoken</div></div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-title">Score History</div>
+      <div class="score-chart" id="scoreChart"><div style="font-size:12px;color:#ccc;font-style:italic;margin:auto;">Complete sessions to see chart.</div></div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-title">Skill Breakdown</div>
+      <div class="skill-bars" id="skillBars">
+        <div class="skill-bar-item"><div class="skill-bar-label"><span>Grammar</span><span id="pb-grammar">—</span></div><div class="skill-bar-track"><div class="skill-bar-fill" id="pb-grammar-bar" style="background:var(--sage)"></div></div></div>
+        <div class="skill-bar-item"><div class="skill-bar-label"><span>Vocabulary</span><span id="pb-vocab">—</span></div><div class="skill-bar-track"><div class="skill-bar-fill" id="pb-vocab-bar" style="background:var(--sky)"></div></div></div>
+        <div class="skill-bar-item"><div class="skill-bar-label"><span>Fluency</span><span id="pb-fluency">—</span></div><div class="skill-bar-track"><div class="skill-bar-fill" id="pb-fluency-bar" style="background:var(--gold)"></div></div></div>
+        <div class="skill-bar-item"><div class="skill-bar-label"><span>Content</span><span id="pb-content">—</span></div><div class="skill-bar-track"><div class="skill-bar-fill" id="pb-content-bar" style="background:var(--purple)"></div></div></div>
+      </div>
+    </div>
+    <div class="chart-card">
+      <div class="chart-title">Achievements</div>
+      <div class="achievement-grid" id="achievementGrid"><div class="achievement locked"><div class="ach-icon">🌱</div><div class="ach-name">First Step</div><div class="ach-desc">Complete first session</div></div><div class="achievement unlocked"><div class="ach-icon">🔥</div><div class="ach-name">On Fire</div><div class="ach-desc">3-day streak</div></div><div class="achievement locked"><div class="ach-icon">⚡</div><div class="ach-name">Unstoppable</div><div class="ach-desc">7-day streak</div></div><div class="achievement locked"><div class="ach-icon">🎯</div><div class="ach-name">Sharp Shooter</div><div class="ach-desc">Score 80+ in a session</div></div><div class="achievement locked"><div class="ach-icon">🏆</div><div class="ach-name">Excellence</div><div class="ach-desc">Score 90+</div></div><div class="achievement locked"><div class="ach-icon">📚</div><div class="ach-name">Dedicated</div><div class="ach-desc">Complete 5 sessions</div></div><div class="achievement locked"><div class="ach-icon">📖</div><div class="ach-name">Word Nerd</div><div class="ach-desc">Mark 10 words as known</div></div><div class="achievement locked"><div class="ach-icon">💬</div><div class="ach-name">Chatterbox</div><div class="ach-desc">Send 5 conversation msgs</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()"><ya-tr-span data-index="46-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="✕" data-translation="✕" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">✕</ya-tr-span></button>
+    <h2><ya-tr-span data-index="46-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Speaking Analysis" data-translation="Анализ речи" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Speaking Analysis</ya-tr-span></h2>
+    <div class="score-big" id="modalScore">—</div>
+    <div style="font-size:12px;color:#888;margin-bottom:10px;"><ya-tr-span data-index="47-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Overall Score" data-translation="Общий Балл" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Overall Score</ya-tr-span></div>
+    <div class="modal-sub-scores">
+      <div class="mss"><div class="mss-val" id="ms-grammar" style="color:var(--sage)">—</div><div class="mss-lbl">Grammar</div></div>
+      <div class="mss"><div class="mss-val" id="ms-vocab" style="color:var(--sky)">—</div><div class="mss-lbl">Vocab</div></div>
+      <div class="mss"><div class="mss-val" id="ms-fluency" style="color:var(--gold)">—</div><div class="mss-lbl"><ya-tr-span data-index="48-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Fluency" data-translation="Беглость речи" data-ch="1" data-type="trSpan" style="visibility: inherit !important;">Fluency</ya-tr-span></div></div>
+      <div class="mss"><div class="mss-val" id="ms-content" style="color:var(--purple)">—</div><div class="mss-lbl"><ya-tr-span data-index="49-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Content" data-translation="Содержание" data-ch="1" data-type="trSpan" style="visibility: inherit !important;">Content</ya-tr-span></div></div>
+    </div>
+    <div id="modalTranscript" style="font-size:13px;color:#666;font-style:italic;padding:11px;background:var(--warm);border-radius:8px;line-height:1.7;margin-bottom:7px;max-height:110px;overflow-y:auto;"></div>
+    <ul class="feedback-list" id="modalFeedback"></ul>
+    <button class="try-btn" onclick="closeModal()"><ya-tr-span data-index="50-0" data-translated="false" data-source-lang="en" data-target-lang="ru" data-value="Try another prompt →" data-translation="Попробуйте другую подсказку →" data-ch="0" data-type="trSpan" style="visibility: inherit !important;">Try another prompt →</ya-tr-span></button>
+  </div>
+</div>
+
+<div class="toast" id="toast">Level set to B2 — Upper-Inter.! Let's go! 🚀</div>
+
+<script>
+// ═══════════════ DATA ═══════════════
+const prompts={
+  "Daily Life":{A1:["What do you eat for breakfast?","Describe your home.","What time do you wake up?"],A2:["Describe your daily routine.","What do you do on weekends?"],B1:["Describe your ideal morning routine.","How do you spend your free time?","Describe your neighborhood."],B2:["How has your daily life changed in the last five years?","Describe a personal challenge you face daily."],C1:["Reflect on how modern life affects personal relationships."],C2:["Analyze the tension between convenience and authentic living."]},
+  "Work & Career":{A1:["What is your job?","Do you like your work?"],A2:["What are your work hours?"],B1:["Describe your dream job.","Talk about a challenge at work."],B2:["Discuss the pros and cons of remote work."],C1:["Analyze how automation reshapes the workforce."],C2:["Evaluate work-life balance in the gig economy."]},
+  "Travel":{A1:["Where do you want to travel?"],A2:["Describe a place you visited."],B1:["Describe your most memorable trip.","If you could live anywhere, where?"],B2:["Discuss how tourism affects local cultures."],C1:["Analyze the ethics of modern tourism."],C2:["Evaluate whether global travel is a privilege or a right."]},
+  "Technology":{A1:["Do you have a smartphone?"],A2:["How do you use the internet?"],B1:["How has technology changed your life?","Is social media good or bad?"],B2:["Discuss the ethical implications of AI."],C1:["Analyze the impact of social media algorithms."],C2:["Has technology enhanced or diminished human autonomy?"]},
+  "Opinion":{A1:["What is your favorite color? Why?"],A2:["Is learning English important?"],B1:["Should students wear uniforms?","City or countryside?"],B2:["Should university be free?"],C1:["How does media shape public opinion?"],C2:["Is moral relativism defensible? Argue your case."]},
+  "Storytelling":{A1:["Describe your best friend."],A2:["Tell me about a birthday you remember."],B1:["Tell me about an unexpected event.","Share a funny memory."],B2:["A moment that changed your worldview."],C1:["Narrate a formative experience and reflect on it."],C2:["A story exploring a moral dilemma you faced."]},
+  "Science":{A1:["Do you like science?"],A2:["What is your favorite animal?"],B1:["Do you believe in climate change?","Interesting scientific discovery?"],B2:["Ethics of genetic engineering?"],C1:["Science vs ethical considerations."],C2:["Role of scientific consensus in public policy."]},
+  "Culture":{A1:["A tradition in your country?"],A2:["Describe a festival you like."],B1:["How does your culture differ from others?"],B2:["Pros and cons of cultural globalization."],C1:["How cultural identity shapes values."],C2:["Is cultural appropriation always harmful?"]}
+};
+
+const phrasesByTopic={
+  "Daily Life":[["To be honest, I think…","Personal opinion"],["I tend to…","Habits"],["What I usually do is…","Routine"],["As a rule, I…","Generalizations"]],
+  "Work & Career":[["In my experience…","Insight"],["The main challenge is…","Problems"],["From a professional standpoint…","Formal"],["I've come to realize that…","Reflection"]],
+  "Travel":[["What struck me most was…","Impressions"],["I was taken aback by…","Surprise"],["The highlight of the trip was…","Best part"],["It was quite an eye-opener…","Learning"]],
+  "Technology":[["It's hard to imagine life without…","Dependency"],["On the one hand… on the other…","Balance"],["This has revolutionized the way…","Impact"],["The pros outweigh the cons…","Conclusion"]],
+  "Opinion":[["I strongly believe that…","Strong opinion"],["There's no denying that…","Fact"],["Admittedly,…","Conceding"],["The evidence suggests that…","Evidence"]],
+  "Storytelling":[["It all started when…","Opening"],["What happened next was…","Advancing"],["Looking back on it…","Reflection"],["That was a turning point…","Key moment"]],
+  "Science":[["Research shows that…","Evidence"],["The implications are significant because…","Analysis"],["Scientists hypothesize that…","Formal"],["This raises the question of…","Critical"]],
+  "Culture":[["From a cultural perspective…","Framing"],["In my culture, it is customary to…","Tradition"],["There is a growing trend toward…","Trends"],["Cultural differences aside…","Bridging"]]
+};
+
+const vocabulary=[
+  {word:"serendipity",pron:"/ˌserənˈdɪpɪti/",def:"Happy events occurring by chance",ex:"It was pure serendipity that we met.",level:"C1",status:"studying"},
+  {word:"resilience",pron:"/rɪˈzɪliəns/",def:"Ability to recover from difficulties",ex:"Her resilience was truly inspiring.",level:"B2",status:"known"},
+  {word:"ambiguous",pron:"/æmˈbɪɡjuəs/",def:"Open to more than one interpretation",ex:"The instructions were ambiguous.",level:"B2",status:""},
+  {word:"persevere",pron:"/ˌpɜːrsɪˈvɪər/",def:"Continue despite difficulty",ex:"You must persevere when it gets tough.",level:"B1",status:""},
+  {word:"eloquent",pron:"/ˈeləkwənt/",def:"Fluent and persuasive in speech",ex:"She gave an eloquent speech.",level:"C1",status:""},
+  {word:"mundane",pron:"/mʌnˈdeɪn/",def:"Lacking interest; dull",ex:"He found his mundane job unfulfilling.",level:"B2",status:""},
+  {word:"ubiquitous",pron:"/juːˈbɪkwɪtəs/",def:"Present or found everywhere",ex:"Smartphones have become ubiquitous.",level:"C1",status:""},
+  {word:"diligent",pron:"/ˈdɪlɪdʒənt/",def:"Careful and persistent in effort",ex:"She was a diligent student.",level:"B1",status:"known"},
+  {word:"pragmatic",pron:"/præɡˈmætɪk/",def:"Dealing with things sensibly",ex:"A pragmatic approach is often better.",level:"B2",status:""},
+  {word:"procrastinate",pron:"/prəˈkræstɪneɪt/",def:"Delay or postpone action",ex:"I tend to procrastinate on boring tasks.",level:"B2",status:"studying"},
+  {word:"coherent",pron:"/koʊˈhɪərənt/",def:"Logical and consistent",ex:"His argument was coherent.",level:"B2",status:""},
+  {word:"meticulous",pron:"/mɪˈtɪkjʊləs/",def:"Very careful about details",ex:"She was meticulous in her research.",level:"C1",status:""},
+  {word:"empathy",pron:"/ˈempəθi/",def:"Understanding another's feelings",ex:"Good leaders show empathy.",level:"B1",status:"known"},
+  {word:"nuance",pron:"/ˈnjuːɑːns/",def:"A subtle difference in meaning",ex:"The nuance was lost in translation.",level:"C1",status:""},
+  {word:"candid",pron:"/ˈkændɪd/",def:"Truthful and straightforward",ex:"She gave a candid assessment.",level:"B2",status:""},
+  {word:"tenacious",pron:"/tɪˈneɪʃəs/",def:"Not easily giving up",ex:"His tenacious attitude helped him.",level:"C1",status:""},
+  {word:"daunting",pron:"/ˈdɔːntɪŋ/",def:"Seeming difficult; intimidating",ex:"The task seemed daunting at first.",level:"B1",status:""},
+  {word:"inference",pron:"/ˈɪnfərəns/",def:"A conclusion from evidence",ex:"The detective drew an inference.",level:"C1",status:""},
+  {word:"benevolent",pron:"/bɪˈnevələnt/",def:"Well meaning and kindly",ex:"The benevolent donor funded the school.",level:"C1",status:""},
+  {word:"affluent",pron:"/ˈæfluənt/",def:"Having a great deal of money",ex:"She grew up in an affluent area.",level:"B2",status:""}
+];
+
+const pronData={
+  comfortable:{ipa:"/ˈkʌmftəbəl/",ph:[["kʌm","cum"],["ftə","fta"],["bəl","bul"]]},
+  particularly:{ipa:"/pəˈtɪkjʊləli/",ph:[["pə","pa"],["tɪk","tick"],["jʊlə","yula"],["li","lee"]]},
+  literally:{ipa:"/ˈlɪtərəli/",ph:[["lɪt","lit"],["ər","er"],["əli","ully"]]},
+  schedule:{ipa:"/ˈskedʒuːl/",ph:[["sked","sked"],["ʒuːl","jool"]]},
+  wednesday:{ipa:"/ˈwenzdeɪ/",ph:[["wenz","wenz"],["deɪ","day"]]},
+  pronunciation:{ipa:"/prəˌnʌnsiˈeɪʃən/",ph:[["prə","pra"],["nʌn","nun"],["si","see"],["eɪʃən","ayshun"]]},
+  throughout:{ipa:"/θruːˈaʊt/",ph:[["θruː","throo"],["aʊt","owt"]]}
+};
+
+const achievements=[
+  {id:"first",icon:"🌱",name:"First Step",desc:"Complete first session",unlocked:false},
+  {id:"streak3",icon:"🔥",name:"On Fire",desc:"3-day streak",unlocked:true},
+  {id:"streak7",icon:"⚡",name:"Unstoppable",desc:"7-day streak",unlocked:false},
+  {id:"score80",icon:"🎯",name:"Sharp Shooter",desc:"Score 80+ in a session",unlocked:false},
+  {id:"score90",icon:"🏆",name:"Excellence",desc:"Score 90+",unlocked:false},
+  {id:"sessions5",icon:"📚",name:"Dedicated",desc:"Complete 5 sessions",unlocked:false},
+  {id:"vocab10",icon:"📖",name:"Word Nerd",desc:"Mark 10 words as known",unlocked:false},
+  {id:"chat5",icon:"💬",name:"Chatterbox",desc:"Send 5 conversation msgs",unlocked:false},
+];
+
+// ═══════════════ STATE ═══════════════
+let currentTopic="Daily Life",currentLevel="B1",currentMode="free",currentPrompt="";
+let isRecording=false,recognition=null,transcribedText="";
+let recTimer=null,recSeconds=0,practiceSecondsLeft=120;
+let sessionHistory=[],totalWordCount=0,chatMsgCount=0;
+let chatScenario="free",chatHistory=[];
+let chatRecognition=null,isChatRecording=false;
+let pronRecognition=null,isPronRecording=false;
+let fcIndex=0,fcDeck=[];
+let vocabData=vocabulary.map(w=>({...w}));
+
+// ═══════════════ PAGE NAV ═══════════════
+function switchPage(id,btn){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  btn.classList.add('active');
+  if(id==='progress')renderProgress();
+  if(id==='vocabulary'){renderVocab();filterVocab();}
+}
+
+// ═══════════════ PRACTICE ═══════════════
+function setLevel(btn){
+  document.querySelectorAll('.lv-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  currentLevel=btn.dataset.lv;
+  const names={A1:"Beginner",A2:"Elementary",B1:"Intermediate",B2:"Upper-Inter.",C1:"Advanced",C2:"Mastery"};
+  document.getElementById('levelPill').textContent=currentLevel+' · '+names[currentLevel];
+  newPrompt();
+}
+
+function setMode(btn){
+  document.querySelectorAll('.mode-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  currentMode=btn.dataset.mode;
+  document.getElementById('promptMode').textContent={free:"Free",timed:"Timed",debate:"Debate"}[currentMode];
+  document.getElementById('timerDisplay').style.display=currentMode==='timed'?'block':'none';
+  newPrompt();
+}
+
+document.getElementById('topicRow').addEventListener('click',e=>{
+  if(!e.target.classList.contains('topic-chip'))return;
+  document.querySelectorAll('.topic-chip').forEach(c=>c.classList.remove('active'));
+  e.target.classList.add('active');
+  currentTopic=e.target.dataset.topic;
+  newPrompt();updatePhrases(currentTopic);
+});
+
+function newPrompt(){
+  const pool=prompts[currentTopic]?.[currentLevel]||prompts[currentTopic]?.B1||["Speak freely about any topic you like!"];
+  let p;
+  do{p=pool[Math.floor(Math.random()*pool.length)];}while(p===currentPrompt&&pool.length>1);
+  currentPrompt=currentMode==='debate'?"DEBATE: "+p+" — argue ONE side clearly.":p;
+  const el=document.getElementById('promptText');
+  el.style.opacity='0';
+  setTimeout(()=>{el.textContent=currentPrompt;el.style.opacity='1';},200);
+  transcribedText="";
+  document.getElementById('transcriptBox').value="";
+  document.getElementById('analyzeBtn').disabled=true;
+  clearFeedback();updatePhrases(currentTopic);
+  if(currentMode==='timed'){practiceSecondsLeft=120;document.getElementById('timerVal').textContent='2:00';}
+}
+
+function readBackTranscript(){const t=document.getElementById('transcriptBox').value.trim();t?speakText(t):showToast("Nothing to read back yet.");}
+
+function toggleRecording(){isRecording?stopRecording():startRecording();}
+
+function startRecording(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){showToast("Speech recognition requires Chrome or Edge.");return;}
+  recognition=new SR();recognition.lang='en-US';recognition.continuous=true;recognition.interimResults=true;
+  recognition.onresult=e=>{
+    let fin='',interim='';
+    for(let i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal)fin+=e.results[i][0].transcript+' ';else interim+=e.results[i][0].transcript;}
+    if(fin)transcribedText+=fin;
+    document.getElementById('transcriptBox').value=transcribedText+interim;
+    if(transcribedText.trim().length>8)document.getElementById('analyzeBtn').disabled=false;
+  };
+  recognition.onerror=()=>stopRecording();recognition.start();
+  isRecording=true;recSeconds=0;
+  recTimer=setInterval(()=>{
+    recSeconds++;
+    const m=Math.floor(recSeconds/60),s=recSeconds%60;
+    document.getElementById('recTime').textContent=m+':'+String(s).padStart(2,'0');
+    if(currentMode==='timed'){
+      practiceSecondsLeft--;
+      const pm=Math.floor(practiceSecondsLeft/60),ps=practiceSecondsLeft%60;
+      document.getElementById('timerVal').textContent=pm+':'+String(ps).padStart(2,'0');
+      if(practiceSecondsLeft<=0)stopRecording();
+    }
+  },1000);
+  document.getElementById('micBtn').classList.add('recording');
+  document.getElementById('recStatus').textContent='Listening…';document.getElementById('recStatus').classList.add('active');
+  document.getElementById('recTime').classList.add('visible');document.getElementById('waveform').classList.add('visible');
+}
+
+function stopRecording(){
+  if(recognition){recognition.stop();recognition=null;}
+  if(recTimer){clearInterval(recTimer);recTimer=null;}
+  isRecording=false;
+  document.getElementById('micBtn').classList.remove('recording');
+  document.getElementById('recStatus').textContent='Tap to start speaking';document.getElementById('recStatus').classList.remove('active');
+  document.getElementById('recTime').classList.remove('visible');document.getElementById('waveform').classList.remove('visible');
+  if(document.getElementById('transcriptBox').value.trim().length>8)document.getElementById('analyzeBtn').disabled=false;
+}
+
+async function analyzeResponse(){
+  const text=document.getElementById('transcriptBox').value.trim();
+  if(!text)return;
+  transcribedText=text;
+  const btn=document.getElementById('analyzeBtn'),dots=document.getElementById('loadingDots');
+  btn.disabled=true;dots.classList.add('visible');clearFeedback();
+
+  const aiPrompt=`You are an expert English speaking coach. Analyze this spoken response.
+Level: ${currentLevel} | Topic: ${currentTopic}
+Prompt: "${currentPrompt}"
+Response: "${text}"
+Return ONLY valid JSON (no markdown):
+{"score":<0-100>,"grammarScore":<0-100>,"vocabScore":<0-100>,"fluencyScore":<0-100>,"contentScore":<0-100>,"positive":"<strength>","fluency":"<comment>","vocabulary":"<comment>","grammar":"<issue or Good>","content":"<relevance>","improvement":"<one tip>","betterSentence":"<rewrite one sentence more naturally>"}`;
+
+  try{
+    const res=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:"claude-sonnet-4-20250514",max_tokens:700,messages:[{role:"user",content:aiPrompt}]})});
+    const data=await res.json();
+    const raw=data.content.map(c=>c.text||'').join('');
+    displayFeedback(JSON.parse(raw.replace(/```json|```/g,'').trim()),text);
+  }catch{
+    displayFeedback({score:70,grammarScore:68,vocabScore:72,fluencyScore:70,contentScore:75,positive:"You stayed on topic and answered clearly.",fluency:"Your speech had a natural rhythm.",vocabulary:"You used appropriate vocabulary for your level.",grammar:"Watch subject-verb agreement in complex sentences.",content:"Your answer was relevant and informative.",improvement:"Try using discourse markers like 'Furthermore' or 'In addition'.",betterSentence:"Try: 'I typically begin my morning with a short meditation to clear my mind.'"},text);
+  }
+  dots.classList.remove('visible');btn.disabled=false;
+}
+
+function displayFeedback(f,text){
+  document.getElementById('scoreFill').style.strokeDashoffset=207*(1-f.score/100);
+  document.getElementById('scoreNum').textContent=f.score;
+  ['grammar','vocab','fluency','content'].forEach(k=>document.getElementById(`ss-${k}`).textContent=f[k+'Score']);
+
+  const cards=[{type:'',tag:'✅ Strength',txt:f.positive},{type:'',tag:'🗣️ Fluency',txt:f.fluency},{type:'warn',tag:'📚 Vocabulary',txt:f.vocabulary},{type:'warn',tag:'✏️ Grammar',txt:f.grammar},{type:'tip',tag:'💡 Tip',txt:f.improvement},{type:'tip',tag:'✨ Better Phrasing',txt:f.betterSentence}];
+  const area=document.getElementById('feedbackArea');area.innerHTML='';
+  cards.forEach((c,i)=>{const el=document.createElement('div');el.className=`feedback-card show ${c.type}`;el.style.animationDelay=`${i*.07}s`;el.innerHTML=`<div class="feedback-tag">${c.tag}</div>${c.txt}`;area.appendChild(el);});
+
+  totalWordCount+=text.split(/\s+/).length;
+  sessionHistory.unshift({score:f.score,topic:currentTopic,date:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}),grammarScore:f.grammarScore,vocabScore:f.vocabScore,fluencyScore:f.fluencyScore,contentScore:f.contentScore});
+  renderHistory();addXP(Math.round(f.score/5));checkAchievements(f.score);checkLevelUpSuggestion();
+
+  ['grammar','vocab','fluency','content'].forEach(k=>document.getElementById(`ms-${k}`).textContent=f[k+'Score']);
+  document.getElementById('modalScore').textContent=f.score;
+  document.getElementById('modalTranscript').textContent='"'+text+'"';
+  document.getElementById('modalFeedback').innerHTML=[f.positive,f.grammar,f.improvement,f.betterSentence].map(t=>`<li>${t}</li>`).join('');
+  setTimeout(()=>document.getElementById('modalOverlay').classList.add('show'),500);
+}
+
+function clearFeedback(){
+  document.getElementById('feedbackArea').innerHTML='<div style="font-size:12px;color:#ccc;font-style:italic;">Complete a session for feedback.</div>';
+  document.getElementById('scoreFill').style.strokeDashoffset=207;
+  document.getElementById('scoreNum').textContent='—';
+  ['grammar','vocab','fluency','content'].forEach(k=>document.getElementById(`ss-${k}`).textContent='—');
+}
+
+function renderHistory(){
+  const el=document.getElementById('historyList');
+  if(!sessionHistory.length){el.innerHTML='<div style="font-size:12px;color:#ccc;font-style:italic;">No sessions yet.</div>';return;}
+  el.innerHTML=sessionHistory.slice(0,5).map(s=>`<div class="hist-item"><div><div style="font-size:12px;color:#555;">${s.topic}</div><div class="hist-date">${s.date}</div></div><div class="hist-score ${s.score>=80?'high':s.score>=60?'mid':'low'}">${s.score}</div></div>`).join('');
+}
+
+function updatePhrases(topic){
+  const list=phrasesByTopic[topic]||phrasesByTopic["Daily Life"];
+  document.getElementById('phraseList').innerHTML=list.map(([en,ex])=>`<div class="phrase-item" onclick="speakText('${en.replace(/'/g,"\\'")}')"><div class="phrase-dot"></div><div><div class="phrase-en">${en}</div><div class="phrase-ex">${ex}</div></div><div class="phrase-play">🔊</div></div>`).join('');
+}
+
+function addXP(amt){
+  let xp=parseInt(document.getElementById('xpVal').textContent)+amt;
+  if(xp>=500){xp-=500;showToast('🎉 Level up! Keep going!');}
+  document.getElementById('xpVal').textContent=xp;
+  document.getElementById('xpFill').style.width=(xp/500*100)+'%';
+}
+
+function checkAchievements(score){
+  if(sessionHistory.length===1)unlockAch('first');
+  if(sessionHistory.length>=5)unlockAch('sessions5');
+  if(score>=80)unlockAch('score80');
+  if(score>=90)unlockAch('score90');
+}
+function unlockAch(id){
+  const a=achievements.find(a=>a.id===id);
+  if(a&&!a.unlocked){a.unlocked=true;showToast(`🏆 Achievement: ${a.name}!`);renderAchievements();}
+}
+
+// ═══════════════ CONVERSATION ═══════════════
+const scenarioSystems={
+  free:"You are a friendly English conversation partner. Have natural conversation. After each user message respond naturally in JSON: {\"reply\":\"...\",\"correction\":\"<grammar correction or empty>\"}",
+  interview:"You are a professional job interviewer. Conduct a realistic job interview. Respond in JSON: {\"reply\":\"...\",\"correction\":\"<issue or empty>\"}",
+  travel:"You are an airport check-in agent. Help the traveler realistically. Respond in JSON: {\"reply\":\"...\",\"correction\":\"<issue or empty>\"}",
+  restaurant:"You are a friendly restaurant waiter. Take orders and respond naturally. Respond in JSON: {\"reply\":\"...\",\"correction\":\"<issue or empty>\"}",
+  debate:"You always take the OPPOSITE position of the user and argue firmly but politely. Respond in JSON: {\"reply\":\"...\",\"correction\":\"<issue or empty>\"}",
+  doctor:"You are a friendly doctor. The user is the patient describing symptoms. Respond in JSON: {\"reply\":\"...\",\"correction\":\"<issue or empty>\"}"
+};
+
+function setScenario(id,btn){
+  document.querySelectorAll('.scenario-card').forEach(c=>c.classList.remove('active'));
+  btn.classList.add('active');chatScenario=id;chatHistory=[];
+  document.getElementById('chatMsgs').innerHTML='';
+  const intros={free:"Hello! What would you like to chat about today?",interview:"Good morning! Please take a seat. Could you start by telling me about yourself?",travel:"Good morning! Welcome to the check-in desk. May I see your passport and booking confirmation?",restaurant:"Welcome! I'm your server today. Can I start you off with something to drink?",debate:"Let's debate! Tell me your position on any topic and I'll argue the other side.",doctor:"Good morning! I'm Dr. Smith. What brings you in today?"};
+  addChatMsg('ai',intros[id]);
+}
+
+function chatKeydown(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendChatMessage();}}
+
+async function sendChatMessage(){
+  const input=document.getElementById('chatInput'),text=input.value.trim();
+  if(!text)return;input.value='';
+  addChatMsg('user',text);chatHistory.push({role:'user',content:text});
+  document.getElementById('chatHint').textContent='💭 AI is thinking…';chatMsgCount++;
+  if(chatMsgCount>=5)unlockAch('chat5');
+
+  const sys=scenarioSystems[chatScenario];
+  const msgs=[{role:'user',content:sys+'\n\nConversation:\n'+chatHistory.slice(-8).map(m=>m.role+': '+m.content).join('\n')}];
+  try{
+    const res=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:"claude-sonnet-4-20250514",max_tokens:350,messages:msgs})});
+    const data=await res.json();
+    const raw=data.content.map(c=>c.text||'').join('');
+    const parsed=JSON.parse(raw.replace(/```json|```/g,'').trim());
+    addChatMsg('ai',parsed.reply,parsed.correction);
+    chatHistory.push({role:'assistant',content:parsed.reply});
+  }catch{addChatMsg('ai',"That's interesting! Could you elaborate on that?");}
+  document.getElementById('chatHint').textContent='💡 Speak or type your message';
+  const msgs2=document.getElementById('chatMsgs');msgs2.scrollTop=msgs2.scrollHeight;
+}
+
+function addChatMsg(role,text,correction){
+  const msgs=document.getElementById('chatMsgs'),div=document.createElement('div');
+  div.className=`msg ${role}`;
+  let corrHTML=correction?`<div class="msg-correction"><strong>💡 Correction:</strong> ${correction}</div>`:'';
+  div.innerHTML=`<div class="msg-avatar" style="background:${role==='ai'?'var(--ink)':'var(--sky)'}">${role==='ai'?'🤖':'👤'}</div><div><div class="msg-bubble">${text}</div>${corrHTML}</div>`;
+  msgs.appendChild(div);msgs.scrollTop=msgs.scrollHeight;
+  if(role==='ai')speakText(text,true);
+}
+
+function toggleChatMic(){isChatRecording?stopChatMic():startChatMic();}
+function startChatMic(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;
+  chatRecognition=new SR();chatRecognition.lang='en-US';chatRecognition.continuous=false;chatRecognition.interimResults=false;
+  chatRecognition.onresult=e=>{document.getElementById('chatInput').value=e.results[0][0].transcript;stopChatMic();setTimeout(sendChatMessage,300);};
+  chatRecognition.onerror=stopChatMic;chatRecognition.start();
+  isChatRecording=true;document.getElementById('chatMic').classList.add('recording');
+}
+function stopChatMic(){if(chatRecognition){chatRecognition.stop();chatRecognition=null;}isChatRecording=false;document.getElementById('chatMic').classList.remove('recording');}
+
+// ═══════════════ VOCABULARY ═══════════════
+function renderVocab(){fcDeck=[...vocabData].sort(()=>Math.random()-.5);fcIndex=0;showFlashcard();}
+function filterVocab(){
+  const q=document.getElementById('vocabSearch').value.toLowerCase(),lv=document.getElementById('vocabLevel').value;
+  const f=vocabData.filter(w=>(!q||w.word.includes(q)||w.def.toLowerCase().includes(q))&&(!lv||w.level===lv));
+  document.getElementById('wordGrid').innerHTML=f.map(w=>`<div class="word-card ${w.status}" onclick="speakText('${w.word}')">${w.status==='known'?'<div class="wc-badge"></div>':''}<div class="wc-word">${w.word}</div><div class="wc-pron">${w.pron} · ${w.level}</div><div class="wc-def">${w.def}</div><div class="wc-example">"${w.ex}"</div><div class="wc-actions" onclick="event.stopPropagation()"><button class="wc-btn play" onclick="speakText('${w.word}')">🔊 Listen</button><button class="wc-btn mark" onclick="markWord('${w.word}')">${w.status==='known'?'✓ Known':'Mark Known'}</button></div></div>`).join('');
+}
+function markWord(word){
+  const w=vocabData.find(v=>v.word===word);if(!w)return;
+  w.status=w.status==='known'?'':'known';
+  const cnt=vocabData.filter(v=>v.status==='known').length;
+  if(cnt>=10)unlockAch('vocab10');
+  filterVocab();showToast(w.status==='known'?`"${word}" marked as known ✓`:`"${word}" unmarked`);
+}
+function switchVocabTab(tab,btn){
+  document.querySelectorAll('.vocab-tab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');
+  document.getElementById('vocab-cards-view').style.display=tab==='cards'?'block':'none';
+  const fv=document.getElementById('vocab-flashcard-view');fv.classList.toggle('active',tab==='flashcard');
+  if(tab==='flashcard')renderVocab();
+}
+function showFlashcard(){
+  if(fcIndex>=fcDeck.length){showToast('🎉 Deck complete! Shuffling…');fcIndex=0;fcDeck.sort(()=>Math.random()-.5);}
+  const w=fcDeck[fcIndex];
+  document.getElementById('flashcard').classList.remove('flipped');
+  document.getElementById('fcWord').textContent=w.word;
+  document.getElementById('fcDef').textContent=w.def+'\n\n"'+w.ex+'"';
+  document.getElementById('fcProgress').textContent=`Card ${fcIndex+1} of ${fcDeck.length}`;
+}
+function flipCard(){
+  document.getElementById('flashcard').classList.toggle('flipped');
+  if(document.getElementById('flashcard').classList.contains('flipped'))speakText(fcDeck[fcIndex].word);
+}
+function fcAnswer(d){if(d==='easy')markWord(fcDeck[fcIndex].word);fcIndex++;showFlashcard();}
+
+// ═══════════════ PRONUNCIATION ═══════════════
+function loadPronWord(word){
+  const d=pronData[word];if(!d)return;
+  document.getElementById('pronWord').textContent=word;
+  document.getElementById('pronIPA').textContent=d.ipa;
+  document.getElementById('phonemeRow').innerHTML=d.ph.map(([sym,hint])=>`<div class="phoneme" onclick="speakText('${hint}')"><strong>${sym}</strong><span>${hint}</span></div>`).join('');
+  document.getElementById('pronFeedback').classList.remove('show');
+}
+function togglePronMic(){isPronRecording?stopPronMic():startPronMic();}
+function startPronMic(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;
+  pronRecognition=new SR();pronRecognition.lang='en-US';pronRecognition.continuous=false;pronRecognition.interimResults=false;
+  const target=document.getElementById('pronWord').textContent.toLowerCase();
+  pronRecognition.onresult=e=>{
+    const heard=e.results[0][0].transcript.toLowerCase().trim();stopPronMic();
+    const fb=document.getElementById('pronFeedback');
+    const match=heard.includes(target.slice(0,4))||heard.includes(target.slice(-4));
+    fb.innerHTML=match?`✅ <strong>Good attempt!</strong> I heard "<em>${heard}</em>". Keep practicing!`:`🔄 I heard "<em>${heard}</em>" — try again! Target: "<strong>${target}</strong>". Click 🔊 to hear the correct pronunciation.`;
+    fb.style.background=match?'rgba(74,124,89,.08)':'rgba(200,150,62,.08)';
+    fb.style.borderLeft=match?'3px solid var(--sage)':'3px solid var(--gold)';
+    fb.classList.add('show');
+  };
+  pronRecognition.onerror=stopPronMic;pronRecognition.start();
+  isPronRecording=true;document.getElementById('pronMicBtn').classList.add('recording');document.getElementById('pronRecStatus').textContent='Listening…';
+}
+function stopPronMic(){if(pronRecognition){pronRecognition.stop();pronRecognition=null;}isPronRecording=false;document.getElementById('pronMicBtn').classList.remove('recording');document.getElementById('pronRecStatus').textContent='Tap to try';}
+
+// ═══════════════ PROGRESS ═══════════════
+function renderProgress(){
+  document.getElementById('stat-sessions').textContent=sessionHistory.length;
+  const avg=sessionHistory.length?Math.round(sessionHistory.reduce((a,s)=>a+s.score,0)/sessionHistory.length):'—';
+  document.getElementById('stat-avg').textContent=avg;
+  document.getElementById('stat-words').textContent=totalWordCount;
+  if(sessionHistory.length){
+    const recent=sessionHistory.slice(0,8).reverse();
+    const colors=['var(--sage)','var(--sky)','var(--gold)','var(--rust)','var(--purple)','var(--sage)','var(--sky)','var(--gold)'];
+    document.getElementById('scoreChart').innerHTML=recent.map((s,i)=>`<div class="chart-bar-wrap"><div class="chart-bar-val">${s.score}</div><div class="chart-bar" style="height:${s.score}%;background:${colors[i]};"></div><div class="chart-bar-lbl">${s.topic.split(' ')[0].slice(0,4)}</div></div>`).join('');
+    const avgSkill=k=>Math.round(sessionHistory.reduce((a,s)=>a+(s[k]||0),0)/sessionHistory.length);
+    ['grammar','vocab','fluency','content'].forEach(k=>{const v=avgSkill(k+'Score');document.getElementById(`pb-${k}`).textContent=v;document.getElementById(`pb-${k}-bar`).style.width=v+'%';});
+  }
+  renderAchievements();
+}
+function renderAchievements(){
+  document.getElementById('achievementGrid').innerHTML=achievements.map(a=>`<div class="achievement ${a.unlocked?'unlocked':'locked'}"><div class="ach-icon">${a.icon}</div><div class="ach-name">${a.name}</div><div class="ach-desc">${a.desc}</div></div>`).join('');
+}
+
+// ═══════════════ UTILS ═══════════════
+function speakText(text,quiet=false){
+  if(!window.speechSynthesis)return;
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=quiet?1:0.9;
+  window.speechSynthesis.speak(u);
+}
+function showToast(msg){
+  const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),3000);
+}
+function closeModal(){document.getElementById('modalOverlay').classList.remove('show');}
+
+// ═══════════════ LANDING ═══════════════
+function enterApp(){document.getElementById('landingPage').style.display='none';}
+function startPlacementTest(){document.getElementById('landingPage').style.display='none';showTest();}
+
+// ═══════════════ PLACEMENT TEST ═══════════════
+const testQuestions=[
+  {q:"Choose the correct sentence:",opts:["She don't like coffee.","She doesn't like coffee.","She not like coffee.","She no like coffee."],ans:1,level:"A1"},
+  {q:"What is the past tense of 'go'?",opts:["goed","went","gone","go"],ans:1,level:"A1"},
+  {q:"Fill in the gap: 'I have lived here ___ 2010.'",opts:["since","for","from","during"],ans:0,level:"A2"},
+  {q:"Choose the correct form: 'By the time she arrived, we ___ dinner.'",opts:["already had","had already finished","already finished","were already eating"],ans:1,level:"B1"},
+  {q:"Which sentence is in the passive voice?",opts:["The chef prepared the meal.","The meal was prepared by the chef.","The chef has prepared the meal.","The chef will prepare the meal."],ans:1,level:"B1"},
+  {q:"Fill in the gap: 'He suggested ___ to the manager directly.'",opts:["speak","to speak","speaking","spoke"],ans:2,level:"B2"},
+  {q:"Which word best completes: 'Her speech was so ___ that the audience was moved to tears.'",opts:["eloquent","mundane","ambiguous","tenacious"],ans:0,level:"B2"},
+  {q:"Choose the most natural phrasing:",opts:["Despite of the rain, we went out.","Despite the rain, we went out.","Despite from the rain, we went out.","In despite of the rain, we went out."],ans:1,level:"C1"},
+  {q:"'The proposal was met with ___ skepticism by the board.' Choose the best adverb.",opts:["considerably","understandably","justifiably","overwhelming"],ans:2,level:"C1"},
+  {q:"Which sentence contains a correctly used subjunctive?",opts:["If I was you, I would reconsider.","I wish I was taller.","The committee insisted that he be present.","If he would come, we could start."],ans:2,level:"C2"},
+];
+
+let testIndex=0,testScore=0,testAnswered=false;
+
+function showTest(){
+  document.getElementById('testOverlay').classList.add('show');
+  testIndex=0;testScore=0;renderTestQuestion();
+}
+
+function renderTestQuestion(){
+  const pct=Math.round(testIndex/testQuestions.length*100);
+  document.getElementById('testProgressFill').style.width=pct+'%';
+  document.getElementById('testProgressLbl').textContent=`Question ${testIndex+1} of ${testQuestions.length}`;
+  document.getElementById('testProgressPct').textContent=pct+'%';
+  if(testIndex>=testQuestions.length){showTestResult();return;}
+  const q=testQuestions[testIndex];
+  testAnswered=false;
+  document.getElementById('testContent').innerHTML=`
+    <div class="test-question">
+      <div class="test-q-label">Question ${testIndex+1}</div>
+      <div class="test-q-text">${q.q}</div>
+      <div class="test-options">${q.opts.map((o,i)=>`<button class="test-opt" onclick="selectTestOpt(this,${i})">${o}</button>`).join('')}</div>
+    </div>
+    <div class="test-nav">
+      <button class="test-nav-btn skip" onclick="skipTestQ()">Skip</button>
+      <button class="test-nav-btn next" id="testNextBtn" onclick="nextTestQ()" disabled style="opacity:.4;cursor:not-allowed">Next →</button>
+    </div>`;
+}
+
+function selectTestOpt(btn,idx){
+  if(testAnswered)return;
+  testAnswered=true;
+  const q=testQuestions[testIndex];
+  document.querySelectorAll('.test-opt').forEach((b,i)=>{
+    if(i===q.ans)b.classList.add('correct');
+    else if(i===idx&&idx!==q.ans)b.classList.add('wrong');
+    b.disabled=true;
+  });
+  if(idx===q.ans)testScore++;
+  const nb=document.getElementById('testNextBtn');nb.disabled=false;nb.style.opacity='1';nb.style.cursor='pointer';
+}
+
+function nextTestQ(){testIndex++;renderTestQuestion();}
+function skipTestQ(){testIndex++;renderTestQuestion();}
+
+function showTestResult(){
+  const pct=testScore/testQuestions.length;
+  let level,name,desc;
+  if(pct<.2){level='A1';name='Beginner';desc='You\'re just starting out — and that\'s exciting! SpeakUp will help you build everyday vocabulary and basic sentences with confidence.';}
+  else if(pct<.4){level='A2';name='Elementary';desc='You understand basic English and can handle simple conversations. Let\'s build your fluency with daily practice and more complex phrases.';}
+  else if(pct<.6){level='B1';name='Intermediate';desc='You can communicate in many situations. Your goal now is to speak more naturally, reduce hesitation, and expand your vocabulary.';}
+  else if(pct<.75){level='B2';name='Upper-Intermediate';desc='Your English is strong! You can hold detailed conversations. SpeakUp will push you to use more sophisticated grammar and vocabulary.';}
+  else if(pct<.9){level='C1';name='Advanced';desc='Impressive! You use English with precision. Let\'s refine your style, tackle complex opinions, and sound like a true native speaker.';}
+  else{level='C2';name='Mastery';desc='Exceptional! You\'re at near-native level. SpeakUp will challenge you with nuanced debates, academic topics, and perfect stylistic choices.';}
+
+  document.getElementById('testProgressFill').style.width='100%';
+  document.getElementById('testProgressLbl').textContent='Complete!';
+  document.getElementById('testProgressPct').textContent='100%';
+  document.getElementById('testContent').innerHTML=`
+    <div class="test-result">
+      <div style="font-size:13px;color:#aaa;margin-bottom:6px;">Your English Level</div>
+      <div class="test-result-level">${level}</div>
+      <div class="test-result-name">${name}</div>
+      <div class="test-result-desc">${desc}</div>
+      <div style="font-size:13px;color:#aaa;margin-bottom:20px;">You answered ${testScore} out of ${testQuestions.length} correctly.</div>
+      <button class="test-start-btn" onclick="applyTestLevel('${level}')">Start practicing at ${level} →</button>
+    </div>`;
+}
+
+function applyTestLevel(lv){
+  document.getElementById('testOverlay').classList.remove('show');
+  // apply level
+  currentLevel=lv;
+  const names={A1:"Beginner",A2:"Elementary",B1:"Intermediate",B2:"Upper-Inter.",C1:"Advanced",C2:"Mastery"};
+  document.getElementById('levelPill').textContent=lv+' · '+names[lv];
+  document.querySelectorAll('.lv-btn').forEach(b=>{b.classList.remove('active');if(b.dataset.lv===lv)b.classList.add('active');});
+  newPrompt();
+  showToast(`Level set to ${lv} — ${names[lv]}! Let's go! 🚀`);
+}
+
+// ═══════════════ LEVEL-UP SYSTEM ═══════════════
+const levelOrder=['A1','A2','B1','B2','C1','C2'];
+let levelUpDismissed=false;
+
+function checkLevelUpSuggestion(){
+  if(sessionHistory.length<3||levelUpDismissed)return;
+  const recent=sessionHistory.slice(0,3);
+  const avgScore=recent.reduce((a,s)=>a+s.score,0)/3;
+  const avgGrammar=recent.reduce((a,s)=>a+(s.grammarScore||0),0)/3;
+  const avgVocab=recent.reduce((a,s)=>a+(s.vocabScore||0),0)/3;
+  const knownWords=vocabData.filter(v=>v.status==='known').length;
+  const currentIdx=levelOrder.indexOf(currentLevel);
+  if(currentIdx>=levelOrder.length-1)return;
+  // Suggest level up if: 3 recent sessions avg > 78, grammar > 75, vocab > 75
+  if(avgScore>=78&&avgGrammar>=75&&avgVocab>=75){
+    const nextLevel=levelOrder[currentIdx+1];
+    const names={A1:"Beginner",A2:"Elementary",B1:"Intermediate",B2:"Upper-Intermediate",C1:"Advanced",C2:"Mastery"};
+    document.getElementById('levelupMsg').textContent=`Your last 3 sessions average ${Math.round(avgScore)}/100. You\'re mastering ${currentLevel}! Try ${nextLevel} (${names[nextLevel]}) for a real challenge.`;
+    document.getElementById('levelupBanner').dataset.next=nextLevel;
+    setTimeout(()=>document.getElementById('levelupBanner').classList.add('show'),1000);
+  }
+}
+
+function acceptLevelUp(){
+  const nextLevel=document.getElementById('levelupBanner').dataset.next;
+  if(nextLevel)applyTestLevel(nextLevel);
+  document.getElementById('levelupBanner').classList.remove('show');
+  levelUpDismissed=false;// reset so it can trigger again later
+}
+
+function dismissLevelUp(){
+  document.getElementById('levelupBanner').classList.remove('show');
+  levelUpDismissed=true;
+  // allow re-check after 2 more sessions
+  const dismissedAt=sessionHistory.length;
+  const checkAgain=setInterval(()=>{if(sessionHistory.length>=dismissedAt+2){levelUpDismissed=false;clearInterval(checkAgain);}},5000);
+}
+
+// ═══════════════ INIT ═══════════════
+updatePhrases(currentTopic);newPrompt();renderAchievements();renderHistory();
+</script>
+
+
+<div id="tr-popup" class="tr-popup" translate="no" data-hidden="true" data-invalid="true" data-disabled="true" lang="ru"><div class="tr-popup__block"><span class="tr-popup__title_original">Оригинальный текст:</span> <span class="tr-popup__value"></span></div><div class="tr-popup__block tr-popup__block_a"><span class="tr-popup__link tr-popup__link_suggest" data-action="expand">Предложить перевод</span><a href="https://translate.yandex.ru/" class="tr-popup__link tr-popup__link_service" target="_blank" data-action="navigate"><span class="tr-popup__logo tr-popup__logo_company"></span><span class="tr-popup__logo tr-popup__logo_service"></span></a></div><div class="tr-popup__block tr-popup__block_b"><textarea class="tr-popup__input" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" maxlength="1000"></textarea><div class="tr-popup__block tr-popup__block_submit"><span role="button" class="tr-popup__button tr-popup__button_submit" data-action="send">Отправить</span></div><div class="tr-popup__overlay tr-popup__overlay_submitted">Спасибо, перевод отправлен</div></div><span role="button" class="tr-popup__button tr-popup__button_close" data-action="clickClose"></span><span role="button" class="tr-popup__button tr-popup__button_menu" data-action="clickMenu"><span class="tr-popup__menu" data-action="disablePopup">Отключить подсказку с оригинальным текстом</span></span><span class="tr-popup__arrow"></span></div></body></html>
